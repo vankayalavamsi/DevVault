@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multi-Step Form</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <div class="card">
+      <h1>Registration</h1>
+
+      <div class="step-panel active" data-step="1">
+        <input id="name" type="text" placeholder="Full name" />
+      </div>
+
+      <div class="step-panel" data-step="2">
+        <input id="email" type="email" placeholder="Email address" />
+      </div>
+
+      <div class="step-panel" data-step="3">
+        <input id="city" type="text" placeholder="City" />
+      </div>
+
+      <div class="step-panel" data-step="4">
+        <h2>Review</h2>
+        <p id="reviewText"></p>
+      </div>
+
+      <div class="actions">
+        <button id="prevBtn" type="button" class="secondary hidden">Previous</button>
+        <button id="nextBtn" type="button">Next</button>
+      </div>
+
+      <p id="errorMessage" class="error"></p>
+    </div>
+  </main>
+</body>
+</html>

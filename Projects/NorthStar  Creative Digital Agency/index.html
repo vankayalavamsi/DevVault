@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NorthStar | Creative Digital Agency</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">North<span>Star.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="tagline">CREATIVE DIGITAL AGENCY</p>
+
+        <h1>Build Your Brand.<br>
+          <span>Make It Unforgettable.</span>
+        </h1>
+
+        <p class="hero-description">
+          We help businesses grow through creative branding,
+          beautiful websites, and powerful digital marketing.
+        </p>
+
+        <a href="#contact" class="btn">Get Started →</a>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <p class="section-tag">WHAT WE DO</p>
+      <h2>Our Services</h2>
+
+      <p class="section-description">
+        Creative solutions to take your business to the next level.
+      </p>
+
+      <div class="card-grid">
+
+        <div class="card service-card">
+          <div class="card-icon">🎨</div>
+          <h3>Branding</h3>
+          <p>
+            Create a unique brand identity that makes your business
+            stand out from the competition.
+          </p>
+        </div>
+
+        <div class="card service-card">
+          <div class="card-icon">💻</div>
+          <h3>Web Design</h3>
+          <p>
+            Build modern, responsive, and user-friendly websites
+            that turn visitors into customers.
+          </p>
+        </div>
+
+        <div class="card service-card">
+          <div class="card-icon">📈</div>
+          <h3>Marketing</h3>
+          <p>
+            Grow your audience and reach more customers through
+            effective digital marketing strategies.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio-section">
+      <p class="section-tag">OUR RECENT WORK</p>
+      <h2>Creative Portfolio</h2>
+
+      <p class="section-description">
+        A selection of projects that showcase our creativity.
+      </p>
+
+      <div class="card-grid">
+
+        <div class="portfolio-card">
+          <img
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700"
+            alt="Website design project"
+          >
+          <div class="portfolio-info">
+            <span>WEB DESIGN</span>
+            <h3>Digital Experience</h3>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <img
+            src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=700"
+            alt="Branding project"
+          >
+          <div class="portfolio-info">
+            <span>BRANDING</span>
+            <h3>Creative Identity</h3>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <img
+            src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=700"
+            alt="Marketing project"
+          >
+          <div class="portfolio-info">
+            <span>MARKETING</span>
+            <h3>Business Growth</h3>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section">
+      <p class="section-tag">MEET OUR PEOPLE</p>
+      <h2>Our Creative Team</h2>
+
+      <div class="card-grid team-grid">
+
+        <div class="team-card">
+          <img
+            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600"
+            alt="Olivia"
+          >
+          <h3>Olivia</h3>
+          <p>Creative Director</p>
+        </div>
+
+        <div class="team-card">
+          <img
+            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600"
+            alt="Marcus"
+          >
+          <h3>Marcus</h3>
+          <p>Lead Web Developer</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <p class="section-tag">LET'S WORK TOGETHER</p>
+      <h2>Have a Project in Mind?</h2>
+
+      <p class="section-description">
+        Tell us about your idea. Let's create something amazing.
+      </p>
+
+      <form id="contactForm">
+
+        <input
+          type="text"
+          id="name"
+          placeholder="Your Name"
+          required
+        >
+
+        <input
+          type="email"
+          id="email"
+          placeholder="Your Email"
+          required
+        >
+
+        <textarea
+          id="projectDetails"
+          placeholder="Tell us about your project..."
+          rows="5"
+          required
+        ></textarea>
+
+        <button type="submit" class="btn">Send Message →</button>
+
+        <p id="formMessage" aria-live="polite"></p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h3>North<span>Star.</span></h3>
+    <p>Creative Ideas. Powerful Results.</p>
+    <p>© 2026 NorthStar. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

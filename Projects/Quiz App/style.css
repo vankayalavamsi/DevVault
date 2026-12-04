@@ -1,0 +1,142 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 20px;
+}
+
+/* Main Container */
+.box {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h1 {
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* Question */
+#question {
+    font-size: 19px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+/* Answer Container */
+#answers {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Answer Buttons */
+#answers button {
+    width: 100%;
+    padding: 13px;
+    background: #f1f2ff;
+    color: #333;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#answers button:hover:not(:disabled) {
+    background: #667eea;
+    color: white;
+    border-color: #667eea;
+}
+
+/* Correct Answer */
+#answers button.correct {
+    background: #2ecc71;
+    color: white;
+    border-color: #2ecc71;
+}
+
+/* Wrong Answer */
+#answers button.wrong {
+    background: #e74c3c;
+    color: white;
+    border-color: #e74c3c;
+}
+
+/* Feedback */
+#feedback {
+    margin-top: 20px;
+    font-size: 17px;
+    font-weight: bold;
+    min-height: 25px;
+}
+
+/* Next and Restart Buttons */
+#next,
+#restart {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#next:hover,
+#restart:hover {
+    background: #764ba2;
+}
+
+/* Score */
+#score {
+    margin-top: 20px;
+    color: #444;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Disabled Buttons */
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .box {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    #question {
+        font-size: 17px;
+    }
+}

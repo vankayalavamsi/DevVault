@@ -1,0 +1,118 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 20px;
+}
+
+/* Main Container */
+.box {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h1 {
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* Description */
+.box > p:first-of-type {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #764ba2;
+    transform: translateY(-2px);
+}
+
+/* Restart Button */
+#restart {
+    background: #e74c3c;
+}
+
+#restart:hover {
+    background: #c0392b;
+}
+
+/* Message */
+#message {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 7px;
+    background: #f1f2ff;
+    color: #333;
+    font-size: 17px;
+    font-weight: bold;
+    min-height: 42px;
+}
+
+/* Attempts */
+#attempts {
+    margin-top: 15px;
+    color: #555;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .box {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}

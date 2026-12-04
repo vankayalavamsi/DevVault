@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="converter">
+    <h1>Currency Converter</h1>
+
+    <label for="amount">Amount</label>
+    <input id="amount" type="number" step="0.01" value="1" />
+
+    <div class="row">
+      <select id="fromCurrency">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="GBP">GBP</option>
+        <option value="INR">INR</option>
+        <option value="JPY">JPY</option>
+      </select>
+
+      <select id="toCurrency">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="GBP">GBP</option>
+        <option value="INR" selected>INR</option>
+        <option value="JPY">JPY</option>
+      </select>
+    </div>
+
+    <button id="convertBtn" type="button">Convert</button>
+
+    <p id="result">Result will appear here.</p>
+  </main>
+</body>
+</html>

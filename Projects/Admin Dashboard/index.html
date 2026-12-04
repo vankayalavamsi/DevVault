@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="dashboard-shell">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <span>✦</span> AdminPanel
+        </div>
+
+        <div class="profile">
+            <div class="profile-avatar">A</div>
+            <div>
+                <h3>Admin User</h3>
+                <p>Administrator</p>
+            </div>
+        </div>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <nav>
+            <a href="#overview" class="nav-link active">
+                <span>▦</span> Overview
+            </a>
+
+            <a href="#analytics" class="nav-link">
+                <span>📊</span> Analytics
+            </a>
+
+            <a href="#reports" class="nav-link">
+                <span>📄</span> Reports
+            </a>
+
+            <a href="#orders" class="nav-link">
+                <span>🛒</span> Orders
+            </a>
+
+            <a href="#customers" class="nav-link">
+                <span>👥</span> Customers
+            </a>
+        </nav>
+
+        <p class="menu-title settings-title">PREFERENCES</p>
+
+        <nav>
+            <a href="#settings" class="nav-link">
+                <span>⚙️</span> Settings
+            </a>
+
+            <a href="#" class="nav-link" id="logoutBtn">
+                <span>🚪</span> Logout
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Admin Dashboard v1.0</p>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-panel" id="overview">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+                <button id="menuToggle" class="menu-toggle">☰</button>
+
+                <div>
+                    <h1>Dashboard Overview</h1>
+                    <p>Welcome back! Here's what's happening today.</p>
+                </div>
+            </div>
+
+            <div class="topbar-right">
+                <button class="notification-btn" id="notificationBtn">
+                    🔔
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="admin-avatar">A</div>
+            </div>
+
+        </header>
+
+        <!-- Dashboard Content -->
+        <div class="dashboard-content">
+
+            <!-- Stats -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Total Sales</span>
+                        <span class="stat-icon purple">₹</span>
+                    </div>
+
+                    <h2>₹9,85,000</h2>
+                    <p class="positive">↑ 12.5% <span>from last month</span></p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Total Users</span>
+                        <span class="stat-icon blue">👥</span>
+                    </div>
+
+                    <h2>12,450</h2>
+                    <p class="positive">↑ 8.2% <span>from last month</span></p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Total Orders</span>
+                        <span class="stat-icon orange">🛍️</span>
+                    </div>
+
+                    <h2>1,324</h2>
+                    <p class="positive">↑ 15.3% <span>from last month</span></p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Pending Orders</span>
+                        <span class="stat-icon green">⏳</span>
+                    </div>
+
+                    <h2>86</h2>
+                    <p class="negative">↓ 3.4% <span>from last month</span></p>
+                </div>
+
+            </section>
+
+            <!-- Chart and Activity -->
+            <section class="middle-grid" id="analytics">
+
+                <div class="panel chart-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Sales Analytics</h2>
+                            <p>Monthly sales performance</p>
+                        </div>
+
+                        <select id="chartFilter">
+                            <option value="monthly">Monthly</option>
+                            <option value="weekly">Weekly</option>
+                        </select>
+                    </div>
+
+                    <div class="chart-container">
+                        <canvas id="salesChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="panel activity-panel">
+                    <h2>Recent Activity</h2>
+                    <p class="panel-subtitle">Latest dashboard updates</p>
+
+                    <div class="activity-item">
+                        <div class="activity-icon purple-bg">🛒</div>
+                        <div>
+                            <h4>New order received</h4>
+                            <p>Order #ORD1024</p>
+                            <span>5 minutes ago</span>
+                        </div>
+                    </div>
+
+                    <div class="activity-item">
+                        <div class="activity-icon blue-bg">👤</div>
+                        <div>
+                            <h4>New user registered</h4>
+                            <p>Rahul joined the platform</p>
+                            <span>20 minutes ago</span>
+                        </div>
+                    </div>
+
+                    <div class="activity-item">
+                        <div class="activity-icon orange-bg">💰</div>
+                        <div>
+                            <h4>Payment received</h4>
+                            <p>₹12,500 received</p>
+                            <span>1 hour ago</span>
+                        </div>
+                    </div>
+
+                    <div class="activity-item">
+                        <div class="activity-icon green-bg">📦</div>
+                        <div>
+                            <h4>Order delivered</h4>
+                            <p>Order #ORD1018</p>
+                            <span>2 hours ago</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Recent Orders -->
+            <section class="panel orders-panel" id="orders">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Recent Orders</h2>
+                        <p>Latest customer transactions</p>
+                    </div>
+
+                    <button class="view-btn" id="viewAllBtn">
+                        View All →
+                    </button>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>#ORD1024</td>
+                                <td>Rahul Sharma</td>
+                                <td>11 Nov 2026</td>
+                                <td>₹12,500</td>
+                                <td><span class="status delivered">Delivered</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#ORD1023</td>
+                                <td>Priya Reddy</td>
+                                <td>10 Nov 2026</td>
+                                <td>₹8,900</td>
+                                <td><span class="status pending">Pending</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#ORD1022</td>
+                                <td>Arjun Kumar</td>
+                                <td>10 Nov 2026</td>
+                                <td>₹15,200</td>
+                                <td><span class="status cancelled">Cancelled</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#ORD1021</td>
+                                <td>Sneha Patel</td>
+                                <td>09 Nov 2026</td>
+                                <td>₹6,750</td>
+                                <td><span class="status delivered">Delivered</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>#ORD1020</td>
+                                <td>Vikram Rao</td>
+                                <td>08 Nov 2026</td>
+                                <td>₹10,300</td>
+                                <td><span class="status pending">Pending</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+            <footer>
+                © 2026 AdminPanel. All rights reserved.
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+</body>
+</html>

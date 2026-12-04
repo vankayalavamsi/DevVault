@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: #f3f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  color: #222;
+}
+
+.container {
+  width: 100%;
+  max-width: 1000px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.tag {
+  display: inline-block;
+  color: #7c3aed;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.header p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+#generate {
+  display: block;
+  margin: 0 auto 35px;
+  padding: 14px 28px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#generate:hover {
+  background: #6425c9;
+  transform: translateY(-2px);
+}
+
+.palette {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+.item {
+  min-height: 180px;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.item:hover {
+  transform: translateY(-5px);
+}
+
+.item strong {
+  background: white;
+  padding: 12px;
+  text-align: center;
+  font-size: 15px;
+  color: #333;
+}
+
+.item button {
+  padding: 10px;
+  border: none;
+  background: #222;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.item button:hover {
+  background: #444;
+}
+
+.tip {
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .palette {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .container {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 500px) {
+  .palette {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  .item {
+    min-height: 150px;
+  }
+}

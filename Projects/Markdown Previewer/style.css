@@ -1,0 +1,408 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f5f6fc;
+  color: #292b40;
+}
+
+/* Navbar */
+
+.navbar {
+  height: 70px;
+  background: white;
+  border-bottom: 1px solid #e9eaf1;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.logo > span:first-child {
+  color: #7160df;
+}
+
+.logo-highlight {
+  color: #7160df;
+}
+
+.nav-tag {
+  color: #9b9daf;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* Main */
+
+.app {
+  max-width: 1350px;
+  margin: auto;
+  padding: 40px 30px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.eyebrow {
+  color: #7160df;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.hero p {
+  color: #9698a9;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Toolbar */
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 12px;
+  border: 1px solid #e9eaf1;
+  border-radius: 12px 12px 0 0;
+  flex-wrap: wrap;
+}
+
+.toolbar-group,
+.toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.tool-btn {
+  width: 37px;
+  height: 35px;
+  border: 1px solid #e9eaf1;
+  background: #fafaff;
+  border-radius: 7px;
+  cursor: pointer;
+  color: #55566b;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.tool-btn:hover {
+  background: #eeebff;
+  border-color: #7160df;
+  color: #7160df;
+}
+
+.action-btn {
+  padding: 9px 12px;
+  border: 1px solid #e9eaf1;
+  background: white;
+  color: #55566b;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.action-btn:hover {
+  background: #f0edff;
+  color: #7160df;
+}
+
+.clear-btn:hover {
+  background: #fff0f0;
+  color: #e05252;
+}
+
+/* Editor Layout */
+
+.editor-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.panel {
+  min-width: 0;
+  background: white;
+  border: 1px solid #e9eaf1;
+  border-top: none;
+  display: flex;
+  flex-direction: column;
+  min-height: 580px;
+  overflow: hidden;
+}
+
+.editor-panel {
+  border-radius: 0 0 12px 12px;
+}
+
+.preview-panel {
+  border-radius: 0 0 12px 12px;
+}
+
+.panel-header {
+  height: 55px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eeeeF3;
+}
+
+.panel-header > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.panel-header h2 {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.panel-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #7160df;
+}
+
+.preview-dot {
+  background: #24b879;
+}
+
+.panel-label {
+  color: #a3a5b3;
+  font-size: 9px;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+/* Textarea */
+
+#markdownInput {
+  flex: 1;
+  width: 100%;
+  min-height: 450px;
+  resize: vertical;
+  border: none;
+  outline: none;
+  padding: 25px;
+  font-family: 'Fira Code', monospace;
+  font-size: 13px;
+  line-height: 1.9;
+  color: #484b60;
+  background: #fff;
+  tab-size: 2;
+}
+
+/* Preview */
+
+.preview-content {
+  flex: 1;
+  padding: 25px;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+  color: #4d5063;
+  font-size: 14px;
+}
+
+.preview-content h1,
+.preview-content h2,
+.preview-content h3 {
+  color: #292b40;
+  line-height: 1.4;
+  margin: 18px 0 12px;
+}
+
+.preview-content h1 {
+  font-size: 29px;
+  border-bottom: 1px solid #eeeeF3;
+  padding-bottom: 12px;
+}
+
+.preview-content h2 {
+  font-size: 22px;
+}
+
+.preview-content h3 {
+  font-size: 18px;
+}
+
+.preview-content p {
+  margin-bottom: 15px;
+}
+
+.preview-content ul,
+.preview-content ol {
+  padding-left: 25px;
+  margin-bottom: 18px;
+}
+
+.preview-content li {
+  margin-bottom: 6px;
+}
+
+.preview-content strong {
+  color: #292b40;
+}
+
+.preview-content a {
+  color: #7160df;
+  text-decoration: none;
+}
+
+.preview-content a:hover {
+  text-decoration: underline;
+}
+
+.preview-content blockquote {
+  border-left: 4px solid #7160df;
+  padding: 12px 18px;
+  margin: 18px 0;
+  background: #f6f4ff;
+  color: #73748a;
+  border-radius: 0 8px 8px 0;
+}
+
+.preview-content code {
+  background: #f0eff7;
+  color: #c04e8a;
+  padding: 3px 6px;
+  border-radius: 5px;
+  font-family: 'Fira Code', monospace;
+  font-size: 12px;
+}
+
+.preview-content pre {
+  background: #25283b;
+  color: #e8e9f5;
+  padding: 18px;
+  border-radius: 9px;
+  overflow-x: auto;
+  margin: 15px 0;
+}
+
+.preview-content pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.preview-content hr {
+  border: none;
+  border-top: 1px solid #e9eaf1;
+  margin: 20px 0;
+}
+
+.preview-content img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* Footer */
+
+.editor-footer {
+  padding: 13px 20px;
+  border-top: 1px solid #eeeeF3;
+  display: flex;
+  justify-content: space-between;
+  color: #a3a5b3;
+  font-size: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #a3a5b3;
+  font-size: 11px;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+  .editor-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    min-height: 450px;
+  }
+
+  #markdownInput {
+    min-height: 350px;
+  }
+
+  .toolbar {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 550px) {
+  .navbar {
+    padding: 0 18px;
+  }
+
+  .nav-tag {
+    font-size: 8px;
+  }
+
+  .app {
+    padding: 30px 15px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .toolbar {
+    flex-direction: column;
+  }
+
+  .toolbar-group,
+  .toolbar-actions {
+    flex-wrap: wrap;
+  }
+
+  .action-btn {
+    flex: 1;
+  }
+
+  .panel {
+    min-height: 400px;
+  }
+
+  #markdownInput {
+    min-height: 300px;
+    padding: 18px;
+    font-size: 12px;
+  }
+
+  .preview-content {
+    padding: 18px;
+  }
+}

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page with Reviews</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="auth-shell">
+
+        <!-- Left Side: Reviews -->
+        <section class="reviews">
+
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <span>TaskFlow</span>
+            </div>
+
+            <div class="review-content">
+                <span class="quote-icon">“</span>
+
+                <h2>What our users say</h2>
+
+                <p class="review-description">
+                    Join thousands of people who make their daily work
+                    simpler and more productive with TaskFlow.
+                </p>
+
+                <div class="review">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "Simple, modern, and easy to use. It has completely
+                        changed how I organize my daily tasks."
+                    </p>
+                    <div class="review-user">
+                        <div class="avatar">A</div>
+                        <div>
+                            <h4>Arjun Kumar</h4>
+                            <span>Student</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "The best productivity tool I've tried.
+                        Everything is organized in one place!"
+                    </p>
+                    <div class="review-user">
+                        <div class="avatar">S</div>
+                        <div>
+                            <h4>Sneha Reddy</h4>
+                            <span>Designer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-dots">
+                    <span class="active"></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <p class="copyright">
+                © 2026 TaskFlow. All rights reserved.
+            </p>
+
+        </section>
+
+        <!-- Right Side: Login -->
+        <section class="login-section">
+
+            <div class="login-card">
+
+                <div class="mobile-logo">✦ TaskFlow</div>
+
+                <div class="welcome-icon">👋</div>
+
+                <h1>Welcome Back!</h1>
+
+                <p class="subtitle">
+                    Enter your details to access your account.
+                </p>
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="you@example.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+
+                        <div class="password-wrapper">
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Enter your password"
+                                minlength="6"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="togglePassword"
+                                class="toggle-password"
+                            >
+                                Show
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember">
+                            <input type="checkbox" id="remember">
+                            Remember me
+                        </label>
+
+                        <a href="#" id="forgotPassword">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="login-btn">
+                        Login to Account →
+                    </button>
+
+                    <p id="message" class="message"></p>
+
+                </form>
+
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+
+                <button class="google-btn" id="googleBtn" type="button">
+                    <span class="google-icon">G</span>
+                    Continue with Google
+                </button>
+
+                <p class="signup-text">
+                    Don't have an account?
+                    <a href="#" id="signupLink">Sign up</a>
+                </p>
+
+                <p class="security-note">
+                    🔒 Your information stays secure.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Settings</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="settings-card">
+
+        <div class="header">
+            <div>
+                <h1>Profile Settings</h1>
+                <p>Manage your personal information and preferences.</p>
+            </div>
+            <span class="settings-icon">⚙️</span>
+        </div>
+
+        <!-- Profile Picture -->
+        <section class="profile-section">
+
+            <div class="avatar-container">
+                <div class="avatar" id="avatar">A</div>
+                <label for="photoUpload" class="camera-btn">📷</label>
+                <input type="file" id="photoUpload" accept="image/*" hidden>
+            </div>
+
+            <div class="profile-info">
+                <h3 id="profileName">Alex Morgan</h3>
+                <p>Update your profile photo</p>
+                <button type="button" id="removePhoto" class="remove-photo">
+                    Remove Photo
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Settings Form -->
+        <form id="settingsForm">
+
+            <h2>Personal Information</h2>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Enter your full name"
+                        value="Alex Morgan"
+                        required
+                        minlength="2"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        value="alex@example.com"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Location</label>
+                    <input
+                        type="text"
+                        id="location"
+                        placeholder="Enter your location"
+                        value="Hyderabad, India"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                        pattern="[0-9+\-\s]{7,15}"
+                    >
+                </div>
+
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Notification Settings -->
+            <h2>Notification Preferences</h2>
+
+            <div class="notification-box">
+
+                <div>
+                    <h3>Email Notifications</h3>
+                    <p>Receive updates and important announcements.</p>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" id="emailNotifications" checked>
+                    <span class="slider"></span>
+                </label>
+
+            </div>
+
+            <div class="notification-box">
+
+                <div>
+                    <h3>Product Updates</h3>
+                    <p>Get information about new features and improvements.</p>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" id="productNotifications">
+                    <span class="slider"></span>
+                </label>
+
+            </div>
+
+            <div class="notification-box">
+
+                <div>
+                    <h3>Security Alerts</h3>
+                    <p>Receive important account security notifications.</p>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" id="securityNotifications" checked>
+                    <span class="slider"></span>
+                </label>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="reset" class="cancel-btn">Reset</button>
+                <button type="submit" class="save-btn">
+                    💾 Save Changes
+                </button>
+            </div>
+
+            <p id="message" class="message"></p>
+
+        </form>
+
+        <footer>
+            © 2026 Profile Settings. All rights reserved.
+        </footer>
+
+    </main>
+
+</body>
+</html>

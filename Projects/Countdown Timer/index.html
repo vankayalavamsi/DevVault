@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="countdown-page">
+    <div class="timer-card">
+      <h1>Countdown Timer</h1>
+
+      <div class="input-group">
+        <label for="minutesInput">Minutes</label>
+        <input id="minutesInput" type="number" min="0" value="1" />
+      </div>
+
+      <div class="input-group">
+        <label for="secondsInput">Seconds</label>
+        <input id="secondsInput" type="number" min="0" max="59" value="0" />
+      </div>
+
+      <div class="display" id="display">01:00</div>
+
+      <div class="controls">
+        <button id="startBtn" type="button">Start</button>
+        <button id="pauseBtn" type="button">Pause</button>
+        <button id="resumeBtn" type="button">Resume</button>
+        <button id="resetBtn" type="button">Reset</button>
+      </div>
+
+      <p id="message" class="message"></p>
+    </div>
+  </main>
+</body>
+</html>

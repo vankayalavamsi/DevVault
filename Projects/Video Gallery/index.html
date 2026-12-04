@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">▶ Video<span>Hub</span></div>
+    <span class="nav-label">YOUR VIDEO COLLECTION</span>
+  </header>
+
+  <main class="page">
+
+    <section class="hero">
+      <span class="eyebrow">WATCH • EXPLORE • ENJOY</span>
+      <h1>Video Gallery</h1>
+      <p>Discover and enjoy your favorite videos in one place.</p>
+    </section>
+
+    <section class="gallery-section">
+      <div class="section-heading">
+        <div>
+          <h2>Featured Videos</h2>
+          <p>Choose a video to start watching.</p>
+        </div>
+
+        <span class="video-count">03 VIDEOS</span>
+      </div>
+
+      <div class="video-grid">
+
+        <div
+          class="video-card"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+          data-title="Big Buck Bunny"
+        >
+          <div class="thumbnail">
+            <img
+              src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80"
+              alt="Nature video thumbnail"
+            />
+            <span class="play-button">▶</span>
+            <span class="video-tag">NATURE</span>
+          </div>
+
+          <div class="video-info">
+            <h3>Big Buck Bunny</h3>
+            <p>A fun sample video to explore.</p>
+            <span class="watch-label">▶ Watch video</span>
+          </div>
+        </div>
+
+        <div
+          class="video-card"
+          data-video="https://www.w3schools.com/html/movie.mp4"
+          data-title="Movie Sample"
+        >
+          <div class="thumbnail">
+            <img
+              src="https://images.unsplash.com/photo-1516321165247-4aa89a48be28?auto=format&fit=crop&w=800&q=80"
+              alt="Technology video thumbnail"
+            />
+            <span class="play-button">▶</span>
+            <span class="video-tag">TECHNOLOGY</span>
+          </div>
+
+          <div class="video-info">
+            <h3>Movie Sample</h3>
+            <p>Enjoy another sample video.</p>
+            <span class="watch-label">▶ Watch video</span>
+          </div>
+        </div>
+
+        <div
+          class="video-card"
+          data-video="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          data-title="Flower Video"
+        >
+          <div class="thumbnail">
+            <img
+              src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80"
+              alt="Flower video thumbnail"
+            />
+            <span class="play-button">▶</span>
+            <span class="video-tag">LIFESTYLE</span>
+          </div>
+
+          <div class="video-info">
+            <h3>Flower Video</h3>
+            <p>A beautiful floral video preview.</p>
+            <span class="watch-label">▶ Watch video</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 VideoHub. Built for video lovers.</p>
+  </footer>
+
+  <!-- Video Modal -->
+  <div
+    id="videoModal"
+    class="modal hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h2 id="modalTitle">Now Playing</h2>
+        <button
+          id="closeVideo"
+          class="close-btn"
+          aria-label="Close video player"
+        >×</button>
+      </div>
+
+      <video id="previewVideo" controls playsinline>
+        Your browser does not support HTML video.
+      </video>
+
+      <p class="modal-caption">Enjoy watching! 🎬</p>
+
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drag and Drop Sortable List</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="list-card">
+
+        <header class="header">
+            <div>
+                <h1>📋 Sortable List</h1>
+                <p>Drag and drop to rearrange your tasks.</p>
+            </div>
+
+            <span class="count-badge" id="itemCount">6 Items</span>
+        </header>
+
+        <div class="instruction">
+            <span>💡</span>
+            Drag the items using the handle to change their order.
+        </div>
+
+        <ul id="sortableList">
+
+            <li draggable="true">
+                <span class="drag-handle">⠿</span>
+                <span class="item-number">01</span>
+                <span class="item-text">Complete HTML Project</span>
+                <span class="item-status completed">✓</span>
+            </li>
+
+            <li draggable="true">
+                <span class="drag-handle">⠿</span>
+                <span class="item-number">02</span>
+                <span class="item-text">Learn CSS Flexbox</span>
+                <span class="item-status pending">○</span>
+            </li>
+
+            <li draggable="true">
+                <span class="drag-handle">⠿</span>
+                <span class="item-number">03</span>
+                <span class="item-text">Practice JavaScript</span>
+                <span class="item-status pending">○</span>
+            </li>
+
+            <li draggable="true">
+                <span class="drag-handle">⠿</span>
+                <span class="item-number">04</span>
+                <span class="item-text">Build a Portfolio</span>
+                <span class="item-status pending">○</span>
+            </li>
+
+            <li draggable="true">
+                <span class="drag-handle">⠿</span>
+                <span class="item-number">05</span>
+                <span class="item-text">Learn Responsive Design</span>
+                <span class="item-status completed">✓</span>
+            </li>
+
+            <li draggable="true">
+                <span class="drag-handle">⠿</span>
+                <span class="item-number">06</span>
+                <span class="item-text">Create a Web Application</span>
+                <span class="item-status pending">○</span>
+            </li>
+
+        </ul>
+
+        <div class="footer">
+            <p id="orderMessage">Your list is ready!</p>
+
+            <button id="resetBtn">
+                ↻ Reset Order
+            </button>
+        </div>
+
+    </main>
+
+</body>
+</html>

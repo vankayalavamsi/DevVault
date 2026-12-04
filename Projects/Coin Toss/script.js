@@ -1,0 +1,3 @@
+let heads=0,tails=0;const result=document.querySelector("#result"),score=document.querySelector("#score");
+document.querySelector("#toss").onclick=()=>{const side=Math.random()<.5?"Heads":"Tails";if(side==="Heads")heads++;else tails++;result.textContent=`Result: ${side}`;score.textContent=`Heads: ${heads} | Tails: ${tails}`};
+document.querySelector("#reset").onclick=()=>{heads=0;tails=0;score.textContent="Heads: 0 | Tails: 0";result.textContent="Ready to toss."};

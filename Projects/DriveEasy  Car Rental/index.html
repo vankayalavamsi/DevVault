@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DriveEasy | Car Rental</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">Drive<span>Easy.</span></a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#cars">Cars</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#booking">Booking</a>
+      </div>
+
+      <a href="#booking" class="nav-btn">Book Now</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="subtitle">YOUR JOURNEY STARTS HERE</p>
+        <h1>Drive anywhere<br>you want.</h1>
+        <p class="hero-description">
+          Find your perfect ride and explore the road with comfort,
+          freedom, and affordable prices.
+        </p>
+        <a href="#cars" class="btn">Explore Cars →</a>
+      </div>
+    </section>
+
+    <!-- Available Cars -->
+    <section class="section" id="cars">
+      <div class="section-heading">
+        <div>
+          <p class="subtitle">CHOOSE YOUR RIDE</p>
+          <h2>Available Cars</h2>
+        </div>
+        <p>Comfortable rides for every journey.</p>
+      </div>
+
+      <div class="card-grid">
+
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800"
+            alt="Compact sedan"
+          >
+          <div class="card-info">
+            <span class="car-category">COMFORT</span>
+            <h3>Compact Sedan</h3>
+            <p>Perfect for city drives and short trips.</p>
+            <div class="card-bottom">
+              <h4>₹3,750 <span>/ day</span></h4>
+              <a href="#booking" class="book-btn" data-car="45">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800"
+            alt="Luxury SUV"
+          >
+          <div class="card-info">
+            <span class="car-category">PREMIUM</span>
+            <h3>Luxury SUV</h3>
+            <p>Extra space and comfort for longer journeys.</p>
+            <div class="card-bottom">
+              <h4>₹7,100 <span>/ day</span></h4>
+              <a href="#booking" class="book-btn" data-car="85">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing">
+      <p class="subtitle">SIMPLE AND TRANSPARENT</p>
+      <h2>Affordable Rental Prices</h2>
+      <p>Choose a car that fits your budget and travel plans.</p>
+
+      <div class="price-grid">
+        <div class="price-box">
+          <h3>Compact Sedan</h3>
+          <h2>₹3,750 <span>/ day</span></h2>
+          <p>Comfortable city travel</p>
+        </div>
+
+        <div class="price-box featured">
+          <span class="popular">POPULAR</span>
+          <h3>Luxury SUV</h3>
+          <h2>₹7,100 <span>/ day</span></h2>
+          <p>Premium travel experience</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section section" id="booking">
+      <div class="booking-info">
+        <p class="subtitle">READY FOR YOUR NEXT TRIP?</p>
+        <h2>Book Your Car</h2>
+        <p>
+          Select your preferred vehicle and rental duration.
+          We'll calculate your estimated rental cost instantly.
+        </p>
+      </div>
+
+      <form id="bookingForm" class="booking-form">
+
+        <label for="customerName">Your Name</label>
+        <input
+          type="text"
+          id="customerName"
+          placeholder="Enter your name"
+          required
+        >
+
+        <label for="carType">Choose Your Car</label>
+        <select id="carType">
+          <option value="45">Compact Sedan - ₹3,750/day</option>
+          <option value="85">Luxury SUV - ₹7,100/day</option>
+        </select>
+
+        <label for="daysInput">Rental Duration (Days)</label>
+        <input
+          id="daysInput"
+          type="number"
+          min="1"
+          max="365"
+          value="3"
+          required
+        >
+
+        <button type="submit" class="btn calculate-btn">
+          Calculate Rental Cost
+        </button>
+
+        <div class="result-box" id="result" aria-live="polite">
+          Estimated cost: ₹0
+        </div>
+
+        <button type="button" id="confirmBtn" class="confirm-btn" disabled>
+          Confirm Booking
+        </button>
+
+        <p id="bookingMessage" aria-live="polite"></p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h2>DriveEasy.</h2>
+    <p>Your journey, our responsibility.</p>
+    <p>© 2026 DriveEasy. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

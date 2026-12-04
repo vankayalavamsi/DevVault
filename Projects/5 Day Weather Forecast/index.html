@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5 Day Weather Forecast</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="forecast">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="weather-logo">🌤️</div>
+      <span class="eyebrow">YOUR WEATHER COMPANION</span>
+      <h1>Weather Forecast</h1>
+      <p>Plan your next five days with confidence.</p>
+    </header>
+
+    <!-- Search -->
+    <section class="search-section">
+      <form id="searchForm">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Enter city name..."
+          autocomplete="off"
+          required
+        />
+
+        <button type="submit" id="searchBtn">
+          🔍 Search
+        </button>
+      </form>
+
+      <div class="search-options">
+        <span id="locationName">Search for a city to see its forecast.</span>
+
+        <div class="unit-toggle">
+          <button id="celsiusBtn" class="unit-btn active">°C</button>
+          <button id="fahrenheitBtn" class="unit-btn">°F</button>
+        </div>
+      </div>
+
+      <p id="statusMessage" aria-live="polite"></p>
+    </section>
+
+    <!-- Forecast Heading -->
+    <section class="forecast-section">
+      <div class="section-heading">
+        <div>
+          <span class="section-label">UPCOMING WEATHER</span>
+          <h2>5 Day Forecast</h2>
+        </div>
+
+        <span class="forecast-badge">📅 5 DAYS</span>
+      </div>
+
+      <!-- Forecast Cards -->
+      <div class="cards" id="forecastCards">
+        <div class="empty-state">
+          <span>🌍</span>
+          <h3>Weather starts here</h3>
+          <p>Search for a city to view its 5-day forecast.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>Weather Forecast Dashboard © 2026</p>
+      <small>Weather data powered by Open-Meteo.</small>
+    </footer>
+
+  </main>
+
+</body>
+</html>

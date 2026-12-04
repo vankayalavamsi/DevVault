@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Slider</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="slider-page">
+    <div class="slider">
+      <button class="nav prev" type="button">Previous</button>
+
+      <div class="slides">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="Mountain view" />
+        <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1200&q=80" alt="Forest path" />
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=80" alt="Lake at sunset" />
+      </div>
+
+      <button class="nav next" type="button">Next</button>
+    </div>
+
+    <div class="dots">
+      <button class="dot active" type="button" aria-label="Show image 1"></button>
+      <button class="dot" type="button" aria-label="Show image 2"></button>
+      <button class="dot" type="button" aria-label="Show image 3"></button>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Video Player</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="video-player">
+
+    <h1>🎬 Online Video Player</h1>
+
+    <video id="video" controls width="100%">
+  <source
+    src="https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4"
+    type="video/mp4"
+  >
+  Your browser does not support HTML5 video.
+</video>
+
+    <div class="controls">
+      <button id="playBtn" type="button">▶ Play</button>
+      <button id="pauseBtn" type="button">⏸ Pause</button>
+
+      <label for="volume">Volume</label>
+      <input
+        id="volume"
+        type="range"
+        min="0"
+        max="1"
+        step="0.1"
+        value="0.7"
+      >
+
+      <select id="speed">
+        <option value="1">1x</option>
+        <option value="1.5">1.5x</option>
+        <option value="2">2x</option>
+      </select>
+
+      <button id="fullScreenBtn" type="button">
+        Full Screen
+      </button>
+    </div>
+
+    <p id="message"></p>
+
+  </main>
+
+</body>
+</html>

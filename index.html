@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DevVault</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+
+            <h1>DevVault</h1>
+
+            <div class="header-actions">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search projects..."
+                    aria-label="Search projects"
+                >
+
+                <button id="themeToggle">🌙</button>
+            </div>
+
+        </div>
+
+        <div class="container stats">
+            <p>Total Projects: <strong id="totalProjects">0</strong></p>
+            <p>Showing: <strong id="showingProjects">0</strong></p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container main">
+
+        <!-- Filters -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="tool">Tools</button>
+            <button class="filter-btn" data-filter="app">Apps</button>
+            <button class="filter-btn" data-filter="game">Games</button>
+        </div>
+
+        <!-- Projects -->
+        <div id="projectsGrid" class="projects-grid"></div>
+
+        <!-- No Results -->
+        <p id="noResults" class="no-results" hidden>
+            No projects found.
+        </p>
+
+        <!-- Error Message -->
+        <p id="errorMessage" class="error-message" hidden>
+            Unable to load projects. Please try again.
+        </p>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 DevVault</p>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button id="scrollToTop" class="top-btn" hidden>
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

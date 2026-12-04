@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio Tracker | Music Player</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <main class="player-container">
+
+    <header class="header">
+      <div class="logo">♫</div>
+      <div>
+        <h1>Audio Tracker</h1>
+        <p>Your personal music space</p>
+      </div>
+    </header>
+
+    <section class="player-card">
+
+      <div class="player-top">
+        <span class="playing-badge">
+          <span class="live-dot"></span>
+          NOW PLAYING
+        </span>
+        <button class="more-btn" id="moreBtn" aria-label="More options">•••</button>
+      </div>
+
+      <!-- Album Art -->
+      <div class="album-art">
+        <img
+          id="albumImage"
+          src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=700"
+          alt="Music album artwork"
+        >
+
+        <div class="album-overlay">
+          <span>♫</span>
+        </div>
+      </div>
+
+      <!-- Song Information -->
+      <div class="song-info">
+        <h2 id="songTitle">Dreams in Motion</h2>
+        <p id="artistName">Ambient Collection</p>
+      </div>
+
+      <!-- Animated Sound Waves -->
+      <div class="wave-container" id="waveContainer">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span>
+      </div>
+
+      <!-- Audio Element -->
+      <audio id="audio" preload="metadata"></audio>
+
+      <!-- Progress Bar -->
+      <div class="progress-section">
+        <input
+          type="range"
+          id="progressBar"
+          min="0"
+          max="100"
+          value="0"
+          aria-label="Audio progress"
+        >
+
+        <div class="time-info">
+          <span id="currentTime">0:00</span>
+          <span id="duration">0:00</span>
+        </div>
+      </div>
+
+      <!-- Playback Controls -->
+      <div class="controls">
+
+        <button id="shuffleBtn" class="small-control" aria-label="Shuffle">
+          🔀
+        </button>
+
+        <button id="prevBtn" class="control-btn" aria-label="Previous track">
+          ⏮
+        </button>
+
+        <button id="playBtn" class="play-btn" aria-label="Play">
+          ▶
+        </button>
+
+        <button id="nextBtn" class="control-btn" aria-label="Next track">
+          ⏭
+        </button>
+
+        <button id="repeatBtn" class="small-control" aria-label="Repeat">
+          🔁
+        </button>
+
+      </div>
+
+      <!-- Volume -->
+      <div class="volume-section">
+        <span>🔈</span>
+        <input
+          type="range"
+          id="volumeBar"
+          min="0"
+          max="1"
+          step="0.01"
+          value="0.7"
+          aria-label="Volume"
+        >
+        <span>🔊</span>
+
+        <select id="speedSelect" aria-label="Playback speed">
+          <option value="0.75">0.75x</option>
+          <option value="1" selected>1x</option>
+          <option value="1.25">1.25x</option>
+          <option value="1.5">1.5x</option>
+          <option value="2">2x</option>
+        </select>
+      </div>
+
+    </section>
+
+    <!-- Playlist -->
+    <section class="playlist-card">
+
+      <div class="playlist-heading">
+        <div>
+          <h2>Your Playlist</h2>
+          <p>Enjoy your favorite tracks.</p>
+        </div>
+        <span id="trackCount">3 TRACKS</span>
+      </div>
+
+      <div id="playlist">
+
+        <button class="track-item active" data-index="0">
+          <span class="track-number">01</span>
+          <span class="track-details">
+            <strong>Dreams in Motion</strong>
+            <small>Ambient Collection</small>
+          </span>
+          <span class="track-duration">Audio</span>
+        </button>
+
+        <button class="track-item" data-index="1">
+          <span class="track-number">02</span>
+          <span class="track-details">
+            <strong>Peaceful Moments</strong>
+            <small>Nature Sounds</small>
+          </span>
+          <span class="track-duration">Audio</span>
+        </button>
+
+        <button class="track-item" data-index="2">
+          <span class="track-number">03</span>
+          <span class="track-details">
+            <strong>Evening Breeze</strong>
+            <small>Relaxing Music</small>
+          </span>
+          <span class="track-duration">Audio</span>
+        </button>
+
+      </div>
+
+    </section>
+
+    <footer>
+      <p>Made for music lovers ♡</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>

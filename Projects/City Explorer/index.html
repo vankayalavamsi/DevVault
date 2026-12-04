@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Explorer</title>
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">🌍 City Explorer</div>
+        <p>Explore beautiful places around the world</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h1>Discover the World</h1>
+            <p>Select a destination and explore its details on the map.</p>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search a city or country..."
+            >
+        </section>
+
+        <section class="content">
+
+            <div class="city-section">
+                <h2>Popular Destinations</h2>
+
+                <div class="city-grid" id="cityGrid">
+
+                    <button class="city-card" data-city="India">
+                        <span class="city-icon">🇮🇳</span>
+                        <h3>India</h3>
+                        <p>New Delhi</p>
+                    </button>
+
+                    <button class="city-card" data-city="New York">
+                        <span class="city-icon">🗽</span>
+                        <h3>New York</h3>
+                        <p>United States</p>
+                    </button>
+
+                    <button class="city-card" data-city="Paris">
+                        <span class="city-icon">🗼</span>
+                        <h3>Paris</h3>
+                        <p>France</p>
+                    </button>
+
+                    <button class="city-card" data-city="Tokyo">
+                        <span class="city-icon">🏯</span>
+                        <h3>Tokyo</h3>
+                        <p>Japan</p>
+                    </button>
+
+                </div>
+
+                <div class="info-card">
+                    <h2 id="locationName">🇮🇳 India</h2>
+                    <p id="locationDetails">
+                        Explore India, a country known for its rich culture,
+                        history, and diverse landscapes.
+                    </p>
+                </div>
+            </div>
+
+            <div class="map-section">
+                <h2>Explore on Map</h2>
+                <div id="map"></div>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 City Explorer | Explore the World 🌍</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

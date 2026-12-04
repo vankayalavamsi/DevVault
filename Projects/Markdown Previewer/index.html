@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Markdown Previewer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <span>✍</span> Mark<span class="logo-highlight">Preview</span>
+    </div>
+    <span class="nav-tag">LIVE MARKDOWN EDITOR</span>
+  </header>
+
+  <main class="app">
+
+    <section class="hero">
+      <span class="eyebrow">WRITE • FORMAT • PREVIEW</span>
+      <h1>Markdown Previewer</h1>
+      <p>Write in Markdown and see your formatted content instantly.</p>
+    </section>
+
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <button class="tool-btn" data-insert="**bold text**" title="Bold">
+          <b>B</b>
+        </button>
+
+        <button class="tool-btn" data-insert="*italic text*" title="Italic">
+          <i>I</i>
+        </button>
+
+        <button class="tool-btn" data-insert="## Heading" title="Heading">
+          H
+        </button>
+
+        <button class="tool-btn" data-insert="[Link text](https://example.com)" title="Link">
+          🔗
+        </button>
+
+        <button class="tool-btn" data-insert="- List item" title="List">
+          ☷
+        </button>
+
+        <button class="tool-btn" data-insert="`inline code`" title="Code">
+          &lt;/&gt;
+        </button>
+
+        <button class="tool-btn" data-insert="> Blockquote" title="Quote">
+          ❝
+        </button>
+      </div>
+
+      <div class="toolbar-actions">
+        <button id="copyBtn" class="action-btn">📋 Copy</button>
+        <button id="downloadBtn" class="action-btn">⬇ Download</button>
+        <button id="clearBtn" class="action-btn clear-btn">Clear</button>
+      </div>
+    </div>
+
+    <main class="editor-layout">
+
+      <!-- Markdown Editor -->
+      <section class="panel editor-panel">
+
+        <div class="panel-header">
+          <div>
+            <span class="panel-dot"></span>
+            <h2>Markdown</h2>
+          </div>
+          <span class="panel-label">EDITOR</span>
+        </div>
+
+        <textarea
+          id="markdownInput"
+          spellcheck="false"
+          aria-label="Markdown editor"
+        ># Hello World
+
+Welcome to **Markdown Previewer**!
+
+This is **bold** text and *italic* text.
+
+## My Favorite Things
+
+- Writing Markdown
+- Building websites
+- Learning JavaScript
+
+### A Quote
+
+> Creativity is intelligence having fun.
+
+### Code Example
+
+`console.log("Hello World!");`
+
+[Visit Google](https://www.google.com)</textarea>
+
+        <div class="editor-footer">
+          <span id="wordCount">0 words</span>
+          <span id="charCount">0 characters</span>
+        </div>
+
+      </section>
+
+      <!-- Preview -->
+      <section class="panel preview-panel">
+
+        <div class="panel-header">
+          <div>
+            <span class="panel-dot preview-dot"></span>
+            <h2>Preview</h2>
+          </div>
+          <span class="panel-label">LIVE OUTPUT</span>
+        </div>
+
+        <div id="preview" class="preview-content"></div>
+
+        <div class="editor-footer">
+          <span>✨ Live preview</span>
+          <span>Markdown Output</span>
+        </div>
+
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Made with ♥ for Markdown lovers.</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>

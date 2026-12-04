@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tabs Component</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="tabs-page">
+    <div class="tabs">
+      <button class="tab active" data-tab="home" type="button">Home</button>
+      <button class="tab" data-tab="about" type="button">About</button>
+      <button class="tab" data-tab="services" type="button">Services</button>
+      <button class="tab" data-tab="contact" type="button">Contact</button>
+    </div>
+
+    <div class="tab-content active" id="home">
+      <h2>Home</h2>
+      <p>Welcome to our website. We help people build better digital experiences.</p>
+    </div>
+
+    <div class="tab-content" id="about">
+      <h2>About</h2>
+      <p>We are a small team focused on design, usability, and frontend learning.</p>
+    </div>
+
+    <div class="tab-content" id="services">
+      <h2>Services</h2>
+      <p>We create responsive websites, interactive components, and starter UI designs.</p>
+    </div>
+
+    <div class="tab-content" id="contact">
+      <h2>Contact</h2>
+      <p>Email: hello@example.com</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invoice Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="app-container">
+
+    <header class="header">
+      <div class="logo">IN</div>
+      <div>
+        <h1>Invoice Generator</h1>
+        <p>Create professional invoices in seconds.</p>
+      </div>
+    </header>
+
+    <main class="layout">
+
+      <!-- Invoice Form -->
+      <section class="form-card">
+        <h2>Create Invoice</h2>
+
+        <div class="form-section">
+          <h3>Invoice Details</h3>
+
+          <div class="form-grid">
+            <label>
+              Invoice Number
+              <input type="text" id="invoiceNumber">
+            </label>
+
+            <label>
+              Invoice Date
+              <input type="date" id="invoiceDate">
+            </label>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h3>Business Details</h3>
+
+          <label>
+            Business Name
+            <input type="text" id="businessName" placeholder="Your Business Name">
+          </label>
+
+          <label>
+            Business Address
+            <textarea id="businessAddress" placeholder="Business address"></textarea>
+          </label>
+        </div>
+
+        <div class="form-section">
+          <h3>Customer Details</h3>
+
+          <label>
+            Customer Name
+            <input type="text" id="customerName" placeholder="Customer name">
+          </label>
+
+          <label>
+            Customer Email
+            <input type="email" id="customerEmail" placeholder="customer@example.com">
+          </label>
+        </div>
+
+        <div class="form-section">
+          <div class="section-heading">
+            <h3>Items</h3>
+            <button type="button" id="addItemBtn" class="add-btn">+ Add Item</button>
+          </div>
+
+          <div id="itemsContainer"></div>
+        </div>
+
+        <div class="form-section">
+          <h3>Tax & Notes</h3>
+
+          <label>
+            GST Rate (%)
+            <input type="number" id="gstRate" min="0" max="100" step="0.01" value="18">
+          </label>
+
+          <label>
+            Notes
+            <textarea id="notes" placeholder="Thank you for your business!"></textarea>
+          </label>
+        </div>
+
+        <button type="button" id="generateBtn" class="generate-btn">
+          Generate Invoice
+        </button>
+
+        <p id="errorMessage" class="error-message"></p>
+      </section>
+
+      <!-- Invoice Preview -->
+      <section class="preview-card">
+        <div class="preview-heading">
+          <h2>Invoice Preview</h2>
+          <span class="preview-badge">LIVE PREVIEW</span>
+        </div>
+
+        <div id="invoiceOutput" class="invoice-paper">
+
+          <div class="empty-state">
+            <div class="empty-icon">📄</div>
+            <h3>Your invoice will appear here</h3>
+            <p>Fill in the details and generate your invoice.</p>
+          </div>
+
+        </div>
+
+        <div class="preview-actions">
+          <button type="button" id="printBtn" class="print-btn" disabled>
+            🖨️ Print Invoice
+          </button>
+
+          <button type="button" id="downloadBtn" class="download-btn" disabled>
+            ⬇ Download PDF
+          </button>
+        </div>
+
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Invoice Generator | Simple, Smart & Professional</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

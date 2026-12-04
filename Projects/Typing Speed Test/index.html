@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="typing-app">
+    <h1>Typing Speed Test</h1>
+
+    <p id="sampleText">The quick brown fox jumps over the lazy dog. Practice typing to improve your speed and accuracy.</p>
+
+    <textarea id="typingInput" rows="5" placeholder="Start typing here..."></textarea>
+
+    <div class="stats">
+      <p>Time: <span id="time">60</span>s</p>
+      <p>WPM: <span id="wpm">0</span></p>
+      <p>Accuracy: <span id="accuracy">100%</span></p>
+      <p>Mistakes: <span id="mistakes">0</span></p>
+    </div>
+
+    <button id="restartBtn" type="button">Restart</button>
+  </main>
+</body>
+</html>

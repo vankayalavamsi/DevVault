@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CartCraft | Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">Cart<span>Craft.</span></a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#deals">Deals</a>
+        <a href="#cart">Cart</a>
+      </div>
+
+      <a href="#cart" class="cart-button">
+        🛒 Cart <span id="cartCount">0</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="subtitle">YOUR FAVORITE ONLINE STORE</p>
+        <h1>Shop smarter.<br>Live better.</h1>
+        <p>
+          Discover amazing products, exciting deals,
+          and everything you need in one place.
+        </p>
+        <a href="#shop" class="btn">Start Shopping →</a>
+      </div>
+    </section>
+
+    <!-- Deals -->
+    <section class="deals" id="deals">
+      <div>
+        <p class="subtitle">LIMITED TIME OFFER</p>
+        <h2>Big Savings, Better Shopping!</h2>
+        <p>Discover amazing products at exciting prices.</p>
+      </div>
+      <a href="#shop" class="deal-btn">Explore Deals →</a>
+    </section>
+
+    <!-- Shopping Layout -->
+    <section class="shop-layout section" id="shop">
+
+      <div class="products">
+
+        <div class="section-heading">
+          <div>
+            <p class="subtitle">HANDPICKED FOR YOU</p>
+            <h2>Our Products</h2>
+          </div>
+        </div>
+
+        <!-- Search -->
+        <div class="shop-controls">
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Search products..."
+          >
+
+          <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="fashion">Fashion</option>
+            <option value="accessories">Accessories</option>
+          </select>
+        </div>
+
+        <div id="productList" class="card-grid"></div>
+
+      </div>
+
+      <!-- Cart -->
+      <aside class="cart" id="cart">
+
+        <h2>🛒 Your Cart</h2>
+        <p class="cart-subtitle">Your selected products</p>
+
+        <div id="cartItems">
+          <p class="empty-cart">Your cart is empty.</p>
+        </div>
+
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <strong id="subtotal">₹0</strong>
+          </div>
+
+          <div class="summary-row">
+            <span>Delivery</span>
+            <strong id="delivery">₹0</strong>
+          </div>
+
+          <div class="summary-row total-row">
+            <span>Total</span>
+            <strong id="grandTotal">₹0</strong>
+          </div>
+        </div>
+
+        <form id="checkoutForm">
+
+          <h3>Checkout Details</h3>
+
+          <label for="customerName">Full Name</label>
+          <input
+            type="text"
+            id="customerName"
+            placeholder="Enter your name"
+            required
+          >
+
+          <label for="customerEmail">Email Address</label>
+          <input
+            type="email"
+            id="customerEmail"
+            placeholder="Enter your email"
+            required
+          >
+
+          <button type="submit" id="checkoutBtn">
+            Place Order →
+          </button>
+
+        </form>
+
+        <p id="checkoutMessage" aria-live="polite"></p>
+
+      </aside>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h2>Cart<span>Craft.</span></h2>
+    <p>Your happiness, delivered through shopping.</p>
+    <p>© 2026 CartCraft. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

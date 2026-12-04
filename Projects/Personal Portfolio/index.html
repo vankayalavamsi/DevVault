@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>Alex<span>.</span></h2>
+        <button id="menu">☰</button>
+        <div id="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <p>HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>I'm <span>Alex</span></h1>
+        <h2>Frontend Developer</h2>
+        <p>I build beautiful, modern and responsive websites using HTML, CSS and JavaScript.</p>
+        <a href="#projects" class="btn">Explore My Work →</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600" alt="Profile portrait">
+</section>
+
+<section class="section" id="about">
+    <h2>About Me</h2>
+    <p class="description">I'm Alex, a passionate frontend developer who loves designing websites, learning new technologies and creating amazing digital experiences.</p>
+</section>
+
+<section class="section skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="grid">
+        <div class="card">HTML5</div>
+        <div class="card">CSS3</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Bootstrap</div>
+        <div class="card">Responsive Design</div>
+        <div class="card">Git & GitHub</div>
+    </div>
+</section>
+
+<section class="section" id="projects">
+    <h2>My Projects</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>🌐 Portfolio Website</h3>
+            <p>A personal website to showcase my skills and work.</p>
+        </div>
+        <div class="card">
+            <h3>📝 Task Manager</h3>
+            <p>An application to organize and manage daily tasks.</p>
+        </div>
+        <div class="card">
+            <h3>🌤️ Weather App</h3>
+            <p>A website that displays weather information using an API.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section education" id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <h3>Bachelor's Degree</h3>
+        <p>Computer Science | University Name</p>
+    </div>
+    <div class="card">
+        <h3>Intermediate</h3>
+        <p>Science Stream | College Name</p>
+    </div>
+    <div class="card">
+        <h3>School Education</h3>
+        <p>Secondary Education | School Name</p>
+    </div>
+</section>
+
+<section class="section contact" id="contact">
+    <h2>Contact Me</h2>
+    <p class="description">Have a project or opportunity? Let's connect!</p>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button class="btn">Send Message →</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+<footer>
+    <h2>Alex<span>.</span></h2>
+    <p>Designed with ❤️ using HTML, CSS & JavaScript</p>
+    <p>© <span id="year"></span> Alex. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

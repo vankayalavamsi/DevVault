@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Alert Box</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <button class="alert-btn success" type="button">Success Alert</button>
+    <button class="alert-btn warning" type="button">Warning Alert</button>
+    <button class="alert-btn error" type="button">Error Alert</button>
+  </main>
+
+  <div id="alertBox" class="alert-box hidden">
+    <div class="alert-content">
+      <button id="closeAlert" type="button">×</button>
+      <h2 id="alertTitle">Alert</h2>
+      <p id="alertMessage">Message</p>
+      <button id="okBtn" type="button">OK</button>
+    </div>
+  </div>
+</body>
+</html>

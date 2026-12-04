@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Show/Hide Content</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="toggle-page">
+    <div class="toggle-card">
+
+      <div class="icon">✨</div>
+
+      <span class="tag">INTERACTIVE COMPONENT</span>
+
+      <h1>Show or Hide Content</h1>
+
+      <p class="description">
+        Click the button below to reveal a hidden message.
+      </p>
+
+      <button id="toggleBtn" type="button" aria-expanded="false"
+        aria-controls="hiddenContent">
+        <span id="buttonIcon">＋</span>
+        <span id="buttonText">Show Content</span>
+      </button>
+
+      <div id="hiddenContent" class="content-box hidden" aria-hidden="true">
+        <div class="content-icon">🎉</div>
+        <h2>Surprise!</h2>
+        <p>
+          You discovered the hidden content! This is a simple example
+          of how JavaScript can show and hide elements on a webpage.
+        </p>
+        <span class="success-label">Content revealed successfully</span>
+      </div>
+
+      <div class="status">
+        <span class="status-dot"></span>
+        <span id="statusText">Content is currently hidden</span>
+      </div>
+
+    </div>
+
+    <footer>
+      Built with HTML, CSS & JavaScript
+    </footer>
+  </main>
+
+</body>
+</html>

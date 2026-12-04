@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ecfeff;
+  font-family: Arial, sans-serif;
+}
+
+.stopwatch-page {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+}
+
+.stopwatch-card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  border: 1px solid #cfeaf1;
+  border-radius: 16px;
+  padding: 28px 22px;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.display {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #0ea5e9;
+  color: white;
+  font-size: 1rem;
+}

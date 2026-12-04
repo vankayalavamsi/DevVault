@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lens & Light | Photography</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">Lens <span>&</span> Light</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="tagline">STORYTELLING THROUGH PHOTOGRAPHY</p>
+        <h1>Capturing Moments<br>That Matter.</h1>
+        <p class="hero-description">
+          Every picture tells a story. Let us capture your beautiful
+          moments and turn them into timeless memories.
+        </p>
+        <a href="#gallery" class="btn">Explore Gallery</a>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+      <p class="section-tag">OUR CREATIVE WORK</p>
+      <h2>Photography Gallery</h2>
+      <p class="section-description">
+        A collection of beautiful moments captured through our lens.
+      </p>
+
+      <div class="gallery-grid">
+
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80"
+            alt="Beautiful landscape"
+          >
+          <div class="image-overlay">
+            <h3>Landscape</h3>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=80"
+            alt="Nature photography"
+          >
+          <div class="image-overlay">
+            <h3>Nature</h3>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80"
+            alt="Lake and mountains"
+          >
+          <div class="image-overlay">
+            <h3>Travel</h3>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80"
+            alt="Mountain sunset"
+          >
+          <div class="image-overlay">
+            <h3>Sunset</h3>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=80"
+            alt="Sunrise landscape"
+          >
+          <div class="image-overlay">
+            <h3>Sunrise</h3>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=800&q=80"
+            alt="Wildlife photography"
+          >
+          <div class="image-overlay">
+            <h3>Wildlife</h3>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="about-image">
+        <img
+          src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=900&q=80"
+          alt="Professional camera"
+        >
+      </div>
+
+      <div class="about-text">
+        <p class="section-tag">ABOUT US</p>
+        <h2>Behind Every Picture Is a Story</h2>
+
+        <p>
+          Welcome to Lens & Light. We are passionate photographers
+          who believe every moment deserves to be remembered.
+        </p>
+
+        <p>
+          From portraits and landscapes to travel and editorial
+          photography, we create beautiful images with a natural
+          and creative style.
+        </p>
+
+        <a href="#contact" class="btn">Work With Us</a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <p class="section-tag">LET'S CONNECT</p>
+      <h2>Book Your Photography Session</h2>
+
+      <p class="section-description">
+        Have a project in mind? Send us a message.
+      </p>
+
+      <form id="contactForm">
+        <input
+          type="text"
+          id="name"
+          placeholder="Your Name"
+          required
+        >
+
+        <input
+          type="email"
+          id="email"
+          placeholder="Your Email"
+          required
+        >
+
+        <textarea
+          id="details"
+          placeholder="Tell us about your project..."
+          rows="5"
+          required
+        ></textarea>
+
+        <button type="submit" class="btn">Send Inquiry</button>
+
+        <p id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Image Preview Popup -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close-lightbox" id="closeLightbox" aria-label="Close image">
+      &times;
+    </button>
+    <img src="" alt="Selected gallery image" id="lightboxImage">
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h3>Lens <span>&</span> Light</h3>
+    <p>Capturing moments. Creating memories.</p>
+    <p>© 2026 Lens & Light. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

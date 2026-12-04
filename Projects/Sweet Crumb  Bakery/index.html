@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Crumb | Bakery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">Sweet <span>Crumb.</span></a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#order">Order</a>
+      </div>
+
+      <a href="#order" class="nav-btn">Order Now</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero" id="about">
+      <div class="hero-content">
+        <p class="subtitle">FRESHLY BAKED EVERY DAY</p>
+        <h1>Warm breads<br>and sweet treats.</h1>
+        <p class="hero-description">
+          Experience the happiness of freshly baked bread,
+          delicious cakes, and handmade pastries.
+        </p>
+        <a href="#menu" class="btn">Explore Our Menu →</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+      <div class="about-image">
+        <img
+          src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800"
+          alt="Freshly baked bakery bread"
+        >
+      </div>
+
+      <div class="about-content">
+        <p class="subtitle">OUR STORY</p>
+        <h2>Made with love,<br>baked with care.</h2>
+        <p>
+          At Sweet Crumb, we believe every bite should bring happiness.
+          We prepare our bakery favorites with carefully selected
+          ingredients and a passion for delicious food.
+        </p>
+        <a href="#menu" class="text-link">Discover Our Favorites →</a>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="subtitle">FRESH FROM OUR OVEN</p>
+          <h2>Bakery Favorites</h2>
+        </div>
+        <p>Something delicious for every moment.</p>
+      </div>
+
+      <div class="card-grid">
+
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1585478259715-876acc5be8eb?w=700"
+            alt="Fresh sourdough bread"
+          >
+          <div class="card-info">
+            <span class="category">FRESH BREAD</span>
+            <h3>Sourdough</h3>
+            <p>Golden crust with a soft, flavorful center.</p>
+            <div class="product-bottom">
+              <h4>₹499</h4>
+              <button class="add-btn" data-name="Sourdough" data-price="499">
+                Add to Order
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+            alt="Chocolate cake"
+          >
+          <div class="card-info">
+            <span class="category">SWEET TREATS</span>
+            <h3>Chocolate Cake</h3>
+            <p>Rich chocolate layers with creamy frosting.</p>
+            <div class="product-bottom">
+              <h4>₹999</h4>
+              <button class="add-btn" data-name="Chocolate Cake" data-price="999">
+                Add to Order
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700"
+            alt="Butter croissant"
+          >
+          <div class="card-info">
+            <span class="category">FRENCH PASTRY</span>
+            <h3>Butter Croissant</h3>
+            <p>Flaky, buttery, and freshly baked.</p>
+            <div class="product-bottom">
+              <h4>₹399</h4>
+              <button class="add-btn" data-name="Butter Croissant" data-price="399">
+                Add to Order
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Special Banner -->
+    <section class="special-banner">
+      <p class="subtitle">A LITTLE SOMETHING SWEET</p>
+      <h2>Freshly baked happiness.</h2>
+      <p>Enjoy delicious treats made fresh every single day.</p>
+      <a href="#order" class="btn light-btn">Order Your Favorites</a>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section" id="reviews">
+      <div class="section-heading center-heading">
+        <div>
+          <p class="subtitle">HAPPY CUSTOMERS</p>
+          <h2>Customer Reviews</h2>
+        </div>
+      </div>
+
+      <div class="review-grid">
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"The pastries are incredible. Everything tastes fresh and delicious!"</p>
+          <h4>Priya S.</h4>
+          <span>Happy Customer</span>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Their chocolate cake is amazing. Perfect for every celebration!"</p>
+          <h4>Rahul M.</h4>
+          <span>Happy Customer</span>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Fresh bread, wonderful flavors, and friendly service. Love this bakery!"</p>
+          <h4>Ananya R.</h4>
+          <span>Happy Customer</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order-section section" id="order">
+
+      <div class="order-info">
+        <p class="subtitle">TASTE SOMETHING SPECIAL</p>
+        <h2>Place Your Order</h2>
+        <p>
+          Choose your favorite bakery items and let us prepare
+          something delicious for you.
+        </p>
+
+        <div class="order-details">
+          <p>🥐 Freshly baked products</p>
+          <p>🍰 Delicious handmade treats</p>
+          <p>❤️ Made with care</p>
+        </div>
+      </div>
+
+      <div class="order-box">
+
+        <form id="orderForm">
+
+          <label for="customerName">Your Name</label>
+          <input
+            type="text"
+            id="customerName"
+            placeholder="Enter your name"
+            required
+          >
+
+          <label for="favoriteItem">Select Bakery Item</label>
+          <select id="favoriteItem" required>
+            <option value="">Choose an item</option>
+            <option value="Sourdough" data-price="499">Sourdough - ₹499</option>
+            <option value="Chocolate Cake" data-price="999">Chocolate Cake - ₹999</option>
+            <option value="Butter Croissant" data-price="399">Butter Croissant - ₹399</option>
+          </select>
+
+          <label for="quantity">Quantity</label>
+          <input
+            type="number"
+            id="quantity"
+            min="1"
+            max="50"
+            value="1"
+            required
+          >
+
+          <div class="order-total">
+            Estimated Total: <span id="orderTotal">₹0</span>
+          </div>
+
+          <button type="submit" class="btn submit-btn">
+            Place Order
+          </button>
+
+          <p id="message" aria-live="polite"></p>
+
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h2>Sweet Crumb.</h2>
+    <p>Freshly baked happiness, one bite at a time.</p>
+    <p>© 2026 Sweet Crumb. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Preview App</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="page">
+
+        <div class="card">
+
+            <h1>Image Preview</h1>
+
+            <p>Select an image from your device to preview it.</p>
+
+            <!-- Image Input -->
+            <input
+                type="file"
+                id="imageInput"
+                accept="image/*"
+            >
+
+            <!-- Image Preview -->
+            <div class="preview-box">
+
+                <img
+                    id="previewImage"
+                    src=""
+                    alt="Selected image preview"
+                >
+
+            </div>
+
+            <!-- Remove Button -->
+            <button
+                id="removeImage"
+                type="button"
+                class="secondary"
+            >
+                Remove Image
+            </button>
+
+            <!-- Message -->
+            <p id="message"></p>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>

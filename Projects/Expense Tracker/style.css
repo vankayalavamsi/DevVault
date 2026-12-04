@@ -1,0 +1,161 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 20px;
+}
+
+/* Main Container */
+.box {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Input and Select */
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #667eea;
+}
+
+/* Add Transaction Button */
+form button {
+    padding: 13px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #764ba2;
+}
+
+/* Totals */
+#totals {
+    margin-top: 25px;
+    padding: 18px;
+    background: #f1f2ff;
+    border-radius: 8px;
+    color: #333;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 2;
+}
+
+/* Transaction List */
+#list {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Transaction Item */
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 5px solid #667eea;
+    word-break: break-word;
+}
+
+/* Income */
+.transaction.income {
+    border-left-color: #27ae60;
+}
+
+/* Expense */
+.transaction.expense {
+    border-left-color: #e74c3c;
+}
+
+/* Transaction Description */
+.transaction h3 {
+    color: #333;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+/* Transaction Amount */
+.transaction p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Delete Button */
+.transaction button {
+    padding: 8px 12px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.transaction button:hover {
+    background: #c0392b;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .box {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .transaction {
+        padding: 12px;
+    }
+}

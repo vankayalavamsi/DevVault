@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopNow | Online Shopping</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">Shop<span>Now</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#">Home</a>
+        <a href="#products">New Arrivals</a>
+        <a href="#deals">Deals</a>
+        <a href="#cart" class="cart-link">
+          Cart (<span id="cartCount">0</span>)
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="tagline">BIG SUMMER SALE</p>
+        <h1>Up to 50% Off</h1>
+        <p>Discover amazing products at unbeatable prices.</p>
+        <a href="#products" class="btn">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section">
+      <p class="section-tag">EXPLORE OUR STORE</p>
+      <h2>Shop by Categories</h2>
+
+      <div class="card-grid categories">
+        <a href="#products" class="category-card">
+          <div class="category-icon">📱</div>
+          <h3>Electronics</h3>
+        </a>
+
+        <a href="#products" class="category-card">
+          <div class="category-icon">👕</div>
+          <h3>Fashion</h3>
+        </a>
+
+        <a href="#products" class="category-card">
+          <div class="category-icon">🏠</div>
+          <h3>Home</h3>
+        </a>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="section products-section">
+      <p class="section-tag">OUR COLLECTION</p>
+      <h2>Featured Products</h2>
+
+      <div class="card-grid">
+
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+              alt="Wireless headphones"
+            >
+            <span class="badge">Popular</span>
+          </div>
+
+          <div class="product-info">
+            <h3>Wireless Headphones</h3>
+            <p class="price">₹1,999</p>
+            <button class="btn add-to-cart"
+              data-name="Wireless Headphones"
+              data-price="1999">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600"
+              alt="Travel backpack"
+            >
+          </div>
+
+          <div class="product-info">
+            <h3>Travel Backpack</h3>
+            <p class="price">₹999</p>
+            <button class="btn add-to-cart"
+              data-name="Travel Backpack"
+              data-price="999">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+              alt="Sports sneakers"
+            >
+            <span class="badge">Sale</span>
+          </div>
+
+          <div class="product-info">
+            <h3>Sports Sneakers</h3>
+            <p class="price">₹1,799</p>
+            <button class="btn add-to-cart"
+              data-name="Sports Sneakers"
+              data-price="1799">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+              alt="Classic wrist watch"
+            >
+          </div>
+
+          <div class="product-info">
+            <h3>Classic Watch</h3>
+            <p class="price">₹2,499</p>
+            <button class="btn add-to-cart"
+              data-name="Classic Watch"
+              data-price="2499">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600"
+              alt="Smart watch"
+            >
+          </div>
+
+          <div class="product-info">
+            <h3>Smart Watch</h3>
+            <p class="price">₹3,499</p>
+            <button class="btn add-to-cart"
+              data-name="Smart Watch"
+              data-price="3499">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1503602642458-232111445657?w=600"
+              alt="Modern chair"
+            >
+          </div>
+
+          <div class="product-info">
+            <h3>Modern Chair</h3>
+            <p class="price">₹2,999</p>
+            <button class="btn add-to-cart"
+              data-name="Modern Chair"
+              data-price="2999">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Promotional Banner -->
+    <section id="deals" class="promo">
+      <p class="section-tag">SPECIAL OFFER</p>
+      <h2>Limited-Time Offer!</h2>
+      <p>Enjoy free delivery on selected products this week.</p>
+      <a href="#products" class="btn">Explore Deals</a>
+    </section>
+
+    <!-- Shopping Cart -->
+    <section id="cart" class="section cart-section">
+      <p class="section-tag">YOUR SHOPPING BAG</p>
+      <h2>Shopping Cart</h2>
+
+      <div id="cartItems">
+        <p class="empty-cart">Your cart is empty. Start shopping!</p>
+      </div>
+
+      <div class="cart-total">
+        <h3>Total: <span id="cartTotal">₹0</span></h3>
+        <button class="btn" id="checkoutBtn">Proceed to Checkout</button>
+      </div>
+
+      <p id="cartMessage" aria-live="polite"></p>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h3>Shop<span>Now</span></h3>
+    <p>Your one-stop destination for online shopping.</p>
+    <p>© 2026 ShopNow. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

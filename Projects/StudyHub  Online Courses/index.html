@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub | Online Courses</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">Study<span>Hub</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#courses">Courses</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#instructors">Instructors</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="tagline">LEARN BY DOING</p>
+        <h1>Build Your Skills With Practical Courses.</h1>
+        <p class="hero-description">
+          Learn new skills, improve your knowledge, and achieve
+          your career goals with expert-led online courses.
+        </p>
+        <a href="#courses" class="btn">Explore Courses</a>
+      </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats">
+      <div class="stat">
+        <h2>5K+</h2>
+        <p>Students</p>
+      </div>
+
+      <div class="stat">
+        <h2>25+</h2>
+        <p>Courses</p>
+      </div>
+
+      <div class="stat">
+        <h2>15+</h2>
+        <p>Expert Mentors</p>
+      </div>
+
+      <div class="stat">
+        <h2>95%</h2>
+        <p>Satisfaction</p>
+      </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section">
+      <p class="section-tag">START LEARNING TODAY</p>
+      <h2>Popular Courses</h2>
+      <p class="section-description">
+        Choose a course and start building your future.
+      </p>
+
+      <div class="card-grid">
+
+        <div class="card course-card">
+          <div class="course-icon">🎨</div>
+          <span class="course-level">Beginner</span>
+          <h3>Web Design</h3>
+          <p>Learn website layouts, color combinations, and UI basics.</p>
+          <div class="course-info">
+            <span>📚 12 Lessons</span>
+            <span>⏱ 4 Weeks</span>
+          </div>
+          <a href="#contact" class="course-link">Learn More →</a>
+        </div>
+
+        <div class="card course-card">
+          <div class="course-icon">💻</div>
+          <span class="course-level">Intermediate</span>
+          <h3>JavaScript</h3>
+          <p>Build interactive websites and learn programming concepts.</p>
+          <div class="course-info">
+            <span>📚 20 Lessons</span>
+            <span>⏱ 6 Weeks</span>
+          </div>
+          <a href="#contact" class="course-link">Learn More →</a>
+        </div>
+
+        <div class="card course-card">
+          <div class="course-icon">📱</div>
+          <span class="course-level">Beginner</span>
+          <h3>CSS Layouts</h3>
+          <p>Create beautiful and responsive website structures.</p>
+          <div class="course-info">
+            <span>📚 15 Lessons</span>
+            <span>⏱ 5 Weeks</span>
+          </div>
+          <a href="#contact" class="course-link">Learn More →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Instructors -->
+    <section id="instructors" class="section instructors-section">
+      <p class="section-tag">LEARN FROM THE BEST</p>
+      <h2>Meet Our Instructors</h2>
+
+      <div class="card-grid">
+
+        <div class="card instructor-card">
+          <img
+            src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600"
+            alt="Emma, UI instructor"
+          >
+          <h3>Emma</h3>
+          <p>UI/UX Design Instructor</p>
+          <span>5 Years Experience</span>
+        </div>
+
+        <div class="card instructor-card">
+          <img
+            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600"
+            alt="Daniel, JavaScript mentor"
+          >
+          <h3>Daniel</h3>
+          <p>JavaScript Mentor</p>
+          <span>7 Years Experience</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section">
+      <p class="section-tag">SIMPLE PRICING</p>
+      <h2>Choose Your Plan</h2>
+      <p class="section-description">
+        Affordable plans to help you learn without limits.
+      </p>
+
+      <div class="card-grid pricing-grid">
+
+        <div class="card pricing-card">
+          <h3>Starter</h3>
+          <h2>₹499<span>/month</span></h2>
+
+          <p>✔ Access to 5 courses</p>
+          <p>✔ Basic learning materials</p>
+          <p>✔ Community support</p>
+          <p>✖ Personal mentoring</p>
+
+          <button class="btn enroll-btn" data-plan="Starter">
+            Choose Starter
+          </button>
+        </div>
+
+        <div class="card pricing-card popular">
+          <span class="popular-badge">MOST POPULAR</span>
+          <h3>Pro</h3>
+          <h2>₹999<span>/month</span></h2>
+
+          <p>✔ Access to all courses</p>
+          <p>✔ Premium learning materials</p>
+          <p>✔ Personal mentoring</p>
+          <p>✔ Certificate of completion</p>
+
+          <button class="btn enroll-btn" data-plan="Pro">
+            Choose Pro
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+      <h2>Your Learning Journey Starts Here!</h2>
+      <p>Take the first step toward your dream career.</p>
+      <button class="btn" id="ctaBtn">Enroll Now</button>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+      <p class="section-tag">GET IN TOUCH</p>
+      <h2>Contact StudyHub</h2>
+      <p class="section-description">
+        Have questions? Send us a message.
+      </p>
+
+      <form id="contactForm">
+        <input
+          type="text"
+          id="studentName"
+          placeholder="Your Name"
+          required
+        >
+
+        <input
+          type="email"
+          id="studentEmail"
+          placeholder="Your Email"
+          required
+        >
+
+        <textarea
+          id="studentMessage"
+          placeholder="Your Message"
+          rows="5"
+          required
+        ></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p id="contactMessage" aria-live="polite"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Enrollment Popup -->
+  <div class="modal" id="enrollModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal" aria-label="Close">
+        &times;
+      </button>
+
+      <p class="section-tag">JOIN STUDYHUB</p>
+      <h2>Course Enrollment</h2>
+
+      <form id="enrollForm">
+        <input
+          type="text"
+          id="enrollName"
+          placeholder="Full Name"
+          required
+        >
+
+        <input
+          type="email"
+          id="enrollEmail"
+          placeholder="Email Address"
+          required
+        >
+
+        <select id="selectedPlan" required>
+          <option value="">Select a Plan</option>
+          <option value="Starter">Starter - ₹499/month</option>
+          <option value="Pro">Pro - ₹999/month</option>
+        </select>
+
+        <button type="submit" class="btn">Submit Enrollment</button>
+        <p id="enrollMessage" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h3>Study<span>Hub</span></h3>
+    <p>Learn Today. Lead Tomorrow.</p>
+    <p>© 2026 StudyHub. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

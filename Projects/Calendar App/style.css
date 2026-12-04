@@ -1,0 +1,282 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f4f9;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* Main Calendar */
+
+.calendar-app {
+    width: 100%;
+    max-width: 650px;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    padding: 30px;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Top Section */
+
+.calendar-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 35px;
+}
+
+.calendar-subtitle {
+    color: #8b95a5;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 6px;
+}
+
+.calendar-top h1 {
+    font-size: 30px;
+    color: #202b3c;
+    font-weight: 700;
+}
+
+.today-btn {
+    background: #eef2ff;
+    color: #5367e8;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 10px 20px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.today-btn:hover {
+    background: #5367e8;
+    color: white;
+}
+
+/* Month Navigation */
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.calendar-header h2 {
+    font-size: 22px;
+    color: #202b3c;
+    font-weight: 650;
+}
+
+.nav-btn {
+    width: 38px;
+    height: 38px;
+
+    border: 1px solid #e8ebf1;
+    border-radius: 9px;
+
+    background: white;
+    color: #526078;
+
+    font-size: 15px;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.nav-btn:hover {
+    background: #5367e8;
+    color: white;
+    border-color: #5367e8;
+}
+
+/* Weekdays */
+
+.weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+
+    text-align: center;
+
+    padding-bottom: 15px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.weekdays span {
+    color: #8993a4;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Calendar Grid */
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+
+    grid-auto-rows: 65px;
+
+    gap: 5px;
+
+    padding-top: 12px;
+}
+
+/* Individual Days */
+
+.day {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    background: transparent;
+
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    color: #344054;
+
+    cursor: pointer;
+
+    transition: background 0.2s, color 0.2s;
+}
+
+button.day:hover {
+    background: #eef2ff;
+    color: #5367e8;
+}
+
+/* Previous and Next Month Days */
+
+.day.other-month {
+    color: #c5cbd5;
+    cursor: pointer;
+}
+
+/* Today's Date */
+
+.day.today {
+    background: #eef2ff;
+    color: #5367e8;
+
+    font-weight: 700;
+}
+
+/* Selected Date */
+
+.day.selected {
+    background: #5367e8;
+    color: white;
+
+    font-weight: 700;
+
+    box-shadow: 0 4px 10px rgba(83, 103, 232, 0.25);
+}
+
+.day.selected:hover {
+    background: #4054d6;
+    color: white;
+}
+
+/* Calendar Footer */
+
+.calendar-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-top: 1px solid #edf0f5;
+
+    margin-top: 20px;
+    padding-top: 20px;
+}
+
+.legend {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #8993a4;
+    font-size: 13px;
+}
+
+.legend-dot {
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+
+    background: #5367e8;
+}
+
+#selectedDate {
+    font-size: 13px;
+    color: #5367e8;
+    font-weight: 600;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 500px) {
+
+    .calendar-app {
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    .calendar-top h1 {
+        font-size: 25px;
+    }
+
+    .calendar-header h2 {
+        font-size: 19px;
+    }
+
+    .calendar-grid {
+        grid-auto-rows: 48px;
+        gap: 3px;
+    }
+
+    .day {
+        font-size: 13px;
+        border-radius: 9px;
+    }
+
+    .weekdays span {
+        font-size: 11px;
+    }
+
+    .calendar-footer {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}

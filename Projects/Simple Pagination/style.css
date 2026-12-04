@@ -1,0 +1,111 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 20px;
+}
+
+/* Main Container */
+.box {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+/* Items Container */
+#items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Individual Items */
+.item {
+    padding: 15px;
+    background: #f1f2ff;
+    border-left: 5px solid #667eea;
+    border-radius: 7px;
+    color: #444;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.item:hover {
+    background: #e5e8ff;
+    transform: translateX(5px);
+}
+
+/* Pagination Container */
+#pages {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+/* Pagination Buttons */
+#pages button {
+    min-width: 38px;
+    padding: 10px 13px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#pages button:hover {
+    background: #764ba2;
+}
+
+/* Active Page */
+#pages button.active {
+    background: #333;
+    font-weight: bold;
+}
+
+/* Disabled Buttons */
+#pages button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .box {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .item {
+        font-size: 14px;
+    }
+}

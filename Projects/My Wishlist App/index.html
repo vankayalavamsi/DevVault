@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Wishlist App</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="wishlist-app">
+
+    <!-- Header -->
+    <header class="app-header">
+      <div class="logo">♡</div>
+      <span class="eyebrow">YOUR PERSONAL COLLECTION</span>
+      <h1>My Wishlist</h1>
+      <p>Keep track of everything you're dreaming of.</p>
+    </header>
+
+    <!-- Statistics -->
+    <section class="stats">
+      <div class="stat-card">
+        <span class="stat-icon">💝</span>
+        <div>
+          <h2 id="totalCount">0</h2>
+          <p>Total Items</p>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <span class="stat-icon">🛍️</span>
+        <div>
+          <h2 id="purchasedCount">0</h2>
+          <p>Purchased</p>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <span class="stat-icon">⭐</span>
+        <div>
+          <h2 id="pendingCount">0</h2>
+          <p>Still Dreaming</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Add Item Form -->
+    <section class="form-section">
+      <h2>Add to Your Wishlist</h2>
+
+      <form id="wishlistForm">
+        <div class="input-group">
+          <label for="itemName">Item Name</label>
+          <input
+            id="itemName"
+            type="text"
+            placeholder="e.g. Wireless Headphones"
+            maxlength="80"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label for="itemCategory">Category</label>
+          <select id="itemCategory" required>
+            <option value="">Select category</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Books">Books</option>
+            <option value="Travel">Travel</option>
+            <option value="Home">Home</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <button type="submit" class="add-btn">+ Add Item</button>
+      </form>
+    </section>
+
+    <!-- Wishlist -->
+    <section class="list-section">
+
+      <div class="list-header">
+        <div>
+          <h2>Your Collection</h2>
+          <p>All your favorite things in one place.</p>
+        </div>
+
+        <span id="itemBadge">0 Items</span>
+      </div>
+
+      <div class="toolbar">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="🔍 Search wishlist..."
+        />
+
+        <select id="filterCategory">
+          <option value="All">All Categories</option>
+          <option value="Electronics">Electronics</option>
+          <option value="Fashion">Fashion</option>
+          <option value="Books">Books</option>
+          <option value="Travel">Travel</option>
+          <option value="Home">Home</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <select id="filterStatus">
+          <option value="All">All Items</option>
+          <option value="Pending">Pending</option>
+          <option value="Purchased">Purchased</option>
+        </select>
+      </div>
+
+      <ul id="wishlistList"></ul>
+
+    </section>
+
+    <footer>
+      Made with ♡ for your dreams.
+    </footer>
+
+  </main>
+
+</body>
+</html>

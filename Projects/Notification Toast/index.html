@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notification Toast</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="page">
+    <div class="content">
+      <span class="tag">INTERACTIVE UI COMPONENT</span>
+      <h1>Toast Notifications</h1>
+      <p>Click a button to see different notification styles.</p>
+
+      <div class="button-group">
+        <button class="toast-btn success" data-type="success" type="button">
+          ✓ Success
+        </button>
+
+        <button class="toast-btn error" data-type="error" type="button">
+          ✕ Error
+        </button>
+
+        <button class="toast-btn warning" data-type="warning" type="button">
+          ⚠ Warning
+        </button>
+
+        <button class="toast-btn info" data-type="info" type="button">
+          ℹ Info
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="false"></div>
+
+</body>
+</html>

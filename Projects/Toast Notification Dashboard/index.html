@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toast Notification Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="dashboard">
+    <div class="dashboard-icon">🔔</div>
+
+    <span class="subtitle">INTERACTIVE UI COMPONENT</span>
+    <h1>Notification Panel</h1>
+
+    <p class="description">
+      Choose a notification type and see it appear instantly.
+    </p>
+
+    <div class="button-row">
+      <button class="toast-btn success" data-type="success">
+        <span>✓</span> Success
+      </button>
+
+      <button class="toast-btn error" data-type="error">
+        <span>✕</span> Error
+      </button>
+
+      <button class="toast-btn warning" data-type="warning">
+        <span>!</span> Warning
+      </button>
+
+      <button class="toast-btn info" data-type="info">
+        <span>i</span> Info
+      </button>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="bottom-info">
+      <span>⚡ Instant notifications</span>
+      <span>⏱ Auto dismiss in 4 seconds</span>
+    </div>
+  </main>
+
+  <div
+    id="toastContainer"
+    class="toast-container"
+    aria-live="polite"
+    aria-atomic="false"
+  ></div>
+
+</body>
+</html>

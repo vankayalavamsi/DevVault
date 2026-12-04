@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="gallery-page">
+    <h1>Image Gallery</h1>
+
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Mountain view" class="thumb" data-index="0">
+      <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=80" alt="Forest path" class="thumb" data-index="1">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="Lake landscape" class="thumb" data-index="2">
+      <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="Sunset over hills" class="thumb" data-index="3">
+      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="Forest landscape" class="thumb" data-index="4">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Lake reflection" class="thumb" data-index="5">
+    </div>
+  </main>
+
+  <div id="lightbox" class="lightbox hidden" aria-modal="true">
+    <button id="closeBtn" class="close-btn" type="button">×</button>
+    <button id="prevBtn" class="nav-btn" type="button">Previous</button>
+    <img id="lightboxImage" src="" alt="Preview" />
+    <button id="nextBtn" class="nav-btn" type="button">Next</button>
+  </div>
+</body>
+</html>

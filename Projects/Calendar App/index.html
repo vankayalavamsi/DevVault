@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Calendar</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="calendar-app">
+
+        <div class="calendar-top">
+            <div>
+                <p class="calendar-subtitle">MY CALENDAR</p>
+                <h1>Calendar</h1>
+            </div>
+
+            <button id="todayBtn" class="today-btn">
+                Today
+            </button>
+        </div>
+
+        <div class="calendar-header">
+
+            <button id="prevMonth" class="nav-btn" aria-label="Previous month">
+                &#10094;
+            </button>
+
+            <h2 id="monthLabel"></h2>
+
+            <button id="nextMonth" class="nav-btn" aria-label="Next month">
+                &#10095;
+            </button>
+
+        </div>
+
+        <div class="weekdays">
+            <span>Sun</span>
+            <span>Mon</span>
+            <span>Tue</span>
+            <span>Wed</span>
+            <span>Thu</span>
+            <span>Fri</span>
+            <span>Sat</span>
+        </div>
+
+        <div id="calendarGrid" class="calendar-grid"></div>
+
+        <div class="calendar-footer">
+            <div class="legend">
+                <span class="legend-dot"></span>
+                <span>Today</span>
+            </div>
+
+            <p id="selectedDate"></p>
+        </div>
+
+    </main>
+
+</body>
+</html>

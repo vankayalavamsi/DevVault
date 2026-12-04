@@ -1,0 +1,1055 @@
+[
+  {
+    "id": 1,
+    "name": "2048-game",
+    "path": "Projects/2048-game/index.html",
+    "icon": "🎮",
+    "hasProject": true,
+    "category": "Game",
+    "createdAt": "2026-12-04T17:05:14.739Z"
+  },
+  {
+    "id": 2,
+    "name": "5 Day Weather Forecast",
+    "path": "Projects/5 Day Weather Forecast/index.html",
+    "icon": "🌦️",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:14.642Z"
+  },
+  {
+    "id": 3,
+    "name": "Admin Dashboard",
+    "path": "Projects/Admin Dashboard/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:14.927Z"
+  },
+  {
+    "id": 4,
+    "name": "Age Calculator",
+    "path": "Projects/Age Calculator/index.html",
+    "icon": "🧮",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:15.065Z"
+  },
+  {
+    "id": 5,
+    "name": "Audio Tracker  Music Player",
+    "path": "Projects/Audio Tracker  Music Player/index.html",
+    "icon": "🎵",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:15.224Z"
+  },
+  {
+    "id": 6,
+    "name": "Back To Top Button",
+    "path": "Projects/Back To Top Button/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:15.323Z"
+  },
+  {
+    "id": 7,
+    "name": "Background Color Changer",
+    "path": "Projects/Background Color Changer/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:15.404Z"
+  },
+  {
+    "id": 8,
+    "name": "Before & After Image Comparison",
+    "path": "Projects/Before & After Image Comparison/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:15.506Z"
+  },
+  {
+    "id": 9,
+    "name": "BMI Calculator",
+    "path": "Projects/BMI Calculator/index.html",
+    "icon": "🧮",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:15.678Z"
+  },
+  {
+    "id": 10,
+    "name": "Bollywood Music Player",
+    "path": "Projects/Bollywood Music Player/index.html",
+    "icon": "🎵",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:15.856Z"
+  },
+  {
+    "id": 11,
+    "name": "Bookmark Manager",
+    "path": "Projects/Bookmark Manager/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:16.034Z"
+  },
+  {
+    "id": 12,
+    "name": "Brew & Bloom Coffee Shop",
+    "path": "Projects/Brew & Bloom Coffee Shop/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:16.205Z"
+  },
+  {
+    "id": 13,
+    "name": "Calculator",
+    "path": "Projects/Calculator/index.html",
+    "icon": "🧮",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:16.370Z"
+  },
+  {
+    "id": 14,
+    "name": "Calculator with History",
+    "path": "Projects/Calculator with History/index.html",
+    "icon": "🧮",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:16.550Z"
+  },
+  {
+    "id": 15,
+    "name": "Calendar App",
+    "path": "Projects/Calendar App/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:16.705Z"
+  },
+  {
+    "id": 16,
+    "name": "CarePlus  Doctor Appointments",
+    "path": "Projects/CarePlus  Doctor Appointments/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:16.854Z"
+  },
+  {
+    "id": 17,
+    "name": "CartCraft  Online Shopping",
+    "path": "Projects/CartCraft  Online Shopping/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:16.952Z"
+  },
+  {
+    "id": 18,
+    "name": "Character Counter",
+    "path": "Projects/Character Counter/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:17.153Z"
+  },
+  {
+    "id": 19,
+    "name": "Character Limit Warning",
+    "path": "Projects/Character Limit Warning/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:17.354Z"
+  },
+  {
+    "id": 20,
+    "name": "City Explorer",
+    "path": "Projects/City Explorer/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:17.506Z"
+  },
+  {
+    "id": 21,
+    "name": "Coin Toss",
+    "path": "Projects/Coin Toss/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:17.645Z"
+  },
+  {
+    "id": 22,
+    "name": "Color Palette Generator",
+    "path": "Projects/Color Palette Generator/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:17.785Z"
+  },
+  {
+    "id": 23,
+    "name": "Copy to Clipboard",
+    "path": "Projects/Copy to Clipboard/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:17.879Z"
+  },
+  {
+    "id": 24,
+    "name": "Countdown Timer",
+    "path": "Projects/Countdown Timer/index.html",
+    "icon": "⏱️",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:18.002Z"
+  },
+  {
+    "id": 25,
+    "name": "Counter App",
+    "path": "Projects/Counter App/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:18.223Z"
+  },
+  {
+    "id": 26,
+    "name": "Country Information App",
+    "path": "Projects/Country Information App/index.html",
+    "icon": "📋",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:18.396Z"
+  },
+  {
+    "id": 27,
+    "name": "Currency Converter",
+    "path": "Projects/Currency Converter/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:18.513Z"
+  },
+  {
+    "id": 28,
+    "name": "Currency Exchange Dashboard",
+    "path": "Projects/Currency Exchange Dashboard/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:18.675Z"
+  },
+  {
+    "id": 29,
+    "name": "Custom Alert Box",
+    "path": "Projects/Custom Alert Box/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:18.857Z"
+  },
+  {
+    "id": 30,
+    "name": "Daily Planner App",
+    "path": "Projects/Daily Planner App/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:18.952Z"
+  },
+  {
+    "id": 31,
+    "name": "Daily Water Tracker",
+    "path": "Projects/Daily Water Tracker/index.html",
+    "icon": "📊",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:19.114Z"
+  },
+  {
+    "id": 32,
+    "name": "Dice Roller",
+    "path": "Projects/Dice Roller/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:19.258Z"
+  },
+  {
+    "id": 33,
+    "name": "Dictionary App",
+    "path": "Projects/Dictionary App/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:19.391Z"
+  },
+  {
+    "id": 34,
+    "name": "Digital Clock",
+    "path": "Projects/Digital Clock/index.html",
+    "icon": "🕐",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:19.498Z"
+  },
+  {
+    "id": 35,
+    "name": "Digital Stopwatch",
+    "path": "Projects/Digital Stopwatch/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:19.658Z"
+  },
+  {
+    "id": 36,
+    "name": "Drag and Drop Sortable List",
+    "path": "Projects/Drag and Drop Sortable List/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:19.818Z"
+  },
+  {
+    "id": 37,
+    "name": "DriveEasy  Car Rental",
+    "path": "Projects/DriveEasy  Car Rental/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:19.952Z"
+  },
+  {
+    "id": 38,
+    "name": "Dropdown Menu",
+    "path": "Projects/Dropdown Menu/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:20.049Z"
+  },
+  {
+    "id": 39,
+    "name": "Employee Directory",
+    "path": "Projects/Employee Directory/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:20.194Z"
+  },
+  {
+    "id": 40,
+    "name": "Expense Tracker",
+    "path": "Projects/Expense Tracker/index.html",
+    "icon": "💰",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:20.345Z"
+  },
+  {
+    "id": 41,
+    "name": "FAQ Accordion",
+    "path": "Projects/FAQ Accordion/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:20.459Z"
+  },
+  {
+    "id": 42,
+    "name": "File Upload Dashboard",
+    "path": "Projects/File Upload Dashboard/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:20.547Z"
+  },
+  {
+    "id": 43,
+    "name": "Flashcard App",
+    "path": "Projects/Flashcard App/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:20.720Z"
+  },
+  {
+    "id": 44,
+    "name": "FlowPilot  Workflow Software",
+    "path": "Projects/FlowPilot  Workflow Software/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:20.888Z"
+  },
+  {
+    "id": 45,
+    "name": "Form Validation",
+    "path": "Projects/Form Validation/index.html",
+    "icon": "📋",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:21.012Z"
+  },
+  {
+    "id": 46,
+    "name": "GitHub Profile Finder",
+    "path": "Projects/GitHub Profile Finder/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:21.149Z"
+  },
+  {
+    "id": 47,
+    "name": "Greeting App",
+    "path": "Projects/Greeting App/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:21.278Z"
+  },
+  {
+    "id": 48,
+    "name": "Habit Tracker",
+    "path": "Projects/Habit Tracker/index.html",
+    "icon": "📊",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:21.351Z"
+  },
+  {
+    "id": 49,
+    "name": "Image Gallery",
+    "path": "Projects/Image Gallery/index.html",
+    "icon": "🖼️",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:21.499Z"
+  },
+  {
+    "id": 50,
+    "name": "Image Preview App",
+    "path": "Projects/Image Preview App/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:21.737Z"
+  },
+  {
+    "id": 51,
+    "name": "Image Slider",
+    "path": "Projects/Image Slider/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:21.878Z"
+  },
+  {
+    "id": 52,
+    "name": "Invoice Generator",
+    "path": "Projects/Invoice Generator/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:22.015Z"
+  },
+  {
+    "id": 53,
+    "name": "Lens & Light  Photography",
+    "path": "Projects/Lens & Light  Photography/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:22.210Z"
+  },
+  {
+    "id": 54,
+    "name": "Like Button",
+    "path": "Projects/Like Button/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:22.349Z"
+  },
+  {
+    "id": 55,
+    "name": "Login Form",
+    "path": "Projects/Login Form/index.html",
+    "icon": "🔐",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:22.484Z"
+  },
+  {
+    "id": 56,
+    "name": "Login Page with Reviews",
+    "path": "Projects/Login Page with Reviews/index.html",
+    "icon": "🔐",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:22.612Z"
+  },
+  {
+    "id": 57,
+    "name": "Markdown Previewer",
+    "path": "Projects/Markdown Previewer/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:22.708Z"
+  },
+  {
+    "id": 58,
+    "name": "Modal Popup",
+    "path": "Projects/Modal Popup/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:22.928Z"
+  },
+  {
+    "id": 59,
+    "name": "ModeX  Fashion Store",
+    "path": "Projects/ModeX  Fashion Store/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:23.089Z"
+  },
+  {
+    "id": 60,
+    "name": "MovieBox  Movie Landing Page",
+    "path": "Projects/MovieBox  Movie Landing Page/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:23.215Z"
+  },
+  {
+    "id": 61,
+    "name": "Multi-Step Form",
+    "path": "Projects/Multi-Step Form/index.html",
+    "icon": "📋",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:23.394Z"
+  },
+  {
+    "id": 62,
+    "name": "My Wishlist App",
+    "path": "Projects/My Wishlist App/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:23.516Z"
+  },
+  {
+    "id": 63,
+    "name": "News Card App",
+    "path": "Projects/News Card App/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:23.692Z"
+  },
+  {
+    "id": 64,
+    "name": "NorthStar  Creative Digital Agency",
+    "path": "Projects/NorthStar  Creative Digital Agency/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:23.803Z"
+  },
+  {
+    "id": 65,
+    "name": "Note Taking App",
+    "path": "Projects/Note Taking App/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:23.966Z"
+  },
+  {
+    "id": 66,
+    "name": "Notes App",
+    "path": "Projects/Notes App/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:24.104Z"
+  },
+  {
+    "id": 67,
+    "name": "Notification Toast",
+    "path": "Projects/Notification Toast/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:24.210Z"
+  },
+  {
+    "id": 68,
+    "name": "Number Guessing Game",
+    "path": "Projects/Number Guessing Game/index.html",
+    "icon": "🎮",
+    "hasProject": true,
+    "category": "Game",
+    "createdAt": "2026-12-04T17:05:24.388Z"
+  },
+  {
+    "id": 69,
+    "name": "Oak & Co.  Professional Business Solutions",
+    "path": "Projects/Oak & Co.  Professional Business Solutions/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:24.578Z"
+  },
+  {
+    "id": 70,
+    "name": "Online Video Player",
+    "path": "Projects/Online Video Player/index.html",
+    "icon": "🎬",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:24.753Z"
+  },
+  {
+    "id": 71,
+    "name": "Password Generator",
+    "path": "Projects/Password Generator/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:24.925Z"
+  },
+  {
+    "id": 72,
+    "name": "Password Strength Checker",
+    "path": "Projects/Password Strength Checker/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:25.013Z"
+  },
+  {
+    "id": 73,
+    "name": "Password Visibility Toggle",
+    "path": "Projects/Password Visibility Toggle/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:25.189Z"
+  },
+  {
+    "id": 74,
+    "name": "PeakFit  Gym & Fitness",
+    "path": "Projects/PeakFit  Gym & Fitness/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:25.327Z"
+  },
+  {
+    "id": 75,
+    "name": "Personal Portfolio",
+    "path": "Projects/Personal Portfolio/index.html",
+    "icon": "👨‍💼",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:25.459Z"
+  },
+  {
+    "id": 76,
+    "name": "Personal Profile Card",
+    "path": "Projects/Personal Profile Card/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:25.543Z"
+  },
+  {
+    "id": 77,
+    "name": "Pomodoro Timer",
+    "path": "Projects/Pomodoro Timer/index.html",
+    "icon": "⏱️",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:25.659Z"
+  },
+  {
+    "id": 78,
+    "name": "Product Details Popup",
+    "path": "Projects/Product Details Popup/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:25.791Z"
+  },
+  {
+    "id": 79,
+    "name": "Product Filter",
+    "path": "Projects/Product Filter/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:25.977Z"
+  },
+  {
+    "id": 80,
+    "name": "Product Search",
+    "path": "Projects/Product Search/index.html",
+    "icon": "🔍",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:26.146Z"
+  },
+  {
+    "id": 81,
+    "name": "Profile Settings",
+    "path": "Projects/Profile Settings/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:26.270Z"
+  },
+  {
+    "id": 82,
+    "name": "Progress Bar",
+    "path": "Projects/Progress Bar/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:26.436Z"
+  },
+  {
+    "id": 83,
+    "name": "Quiz App",
+    "path": "Projects/Quiz App/index.html",
+    "icon": "❓",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:26.530Z"
+  },
+  {
+    "id": 84,
+    "name": "Quiz With Timer",
+    "path": "Projects/Quiz With Timer/index.html",
+    "icon": "⏱️",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:26.683Z"
+  },
+  {
+    "id": 85,
+    "name": "Random Number Generator",
+    "path": "Projects/Random Number Generator/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:26.858Z"
+  },
+  {
+    "id": 86,
+    "name": "Random Quote Generator",
+    "path": "Projects/Random Quote Generator/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:27.015Z"
+  },
+  {
+    "id": 87,
+    "name": "Reading List App",
+    "path": "Projects/Reading List App/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:27.127Z"
+  },
+  {
+    "id": 88,
+    "name": "Responsive Navigation Bar",
+    "path": "Projects/Responsive Navigation Bar/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:27.279Z"
+  },
+  {
+    "id": 89,
+    "name": "Restaurant Website",
+    "path": "Projects/Restaurant Website/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:27.393Z"
+  },
+  {
+    "id": 90,
+    "name": "Rock Paper Scissors",
+    "path": "Projects/Rock Paper Scissors/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:27.489Z"
+  },
+  {
+    "id": 91,
+    "name": "Scientific Calculator",
+    "path": "Projects/Scientific Calculator/index.html",
+    "icon": "🧮",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:27.601Z"
+  },
+  {
+    "id": 92,
+    "name": "Scroll Progress Indicator",
+    "path": "Projects/Scroll Progress Indicator/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:27.879Z"
+  },
+  {
+    "id": 93,
+    "name": "ShopNow  Online Shopping",
+    "path": "Projects/ShopNow  Online Shopping/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:27.984Z"
+  },
+  {
+    "id": 94,
+    "name": "Shopping Cart",
+    "path": "Projects/Shopping Cart/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:28.148Z"
+  },
+  {
+    "id": 95,
+    "name": "Shopping List",
+    "path": "Projects/Shopping List/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:28.304Z"
+  },
+  {
+    "id": 96,
+    "name": "ShowHide Content",
+    "path": "Projects/ShowHide Content/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:28.450Z"
+  },
+  {
+    "id": 97,
+    "name": "Simple Chat Interface",
+    "path": "Projects/Simple Chat Interface/index.html",
+    "icon": "💬",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:28.534Z"
+  },
+  {
+    "id": 98,
+    "name": "Simple Pagination",
+    "path": "Projects/Simple Pagination/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:28.689Z"
+  },
+  {
+    "id": 99,
+    "name": "Simple Poll",
+    "path": "Projects/Simple Poll/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:28.845Z"
+  },
+  {
+    "id": 100,
+    "name": "Student Portal  Dashboard",
+    "path": "Projects/Student Portal  Dashboard/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:28.976Z"
+  },
+  {
+    "id": 101,
+    "name": "StudyHub  Online Courses",
+    "path": "Projects/StudyHub  Online Courses/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:29.109Z"
+  },
+  {
+    "id": 102,
+    "name": "Sweet Crumb  Bakery",
+    "path": "Projects/Sweet Crumb  Bakery/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:29.269Z"
+  },
+  {
+    "id": 103,
+    "name": "Tabs Component",
+    "path": "Projects/Tabs Component/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:29.425Z"
+  },
+  {
+    "id": 104,
+    "name": "Temperature Converter",
+    "path": "Projects/Temperature Converter/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:29.573Z"
+  },
+  {
+    "id": 105,
+    "name": "Testimonial Slider",
+    "path": "Projects/Testimonial Slider/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:29.689Z"
+  },
+  {
+    "id": 106,
+    "name": "Tic Tac Toe",
+    "path": "Projects/Tic Tac Toe/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:29.795Z"
+  },
+  {
+    "id": 107,
+    "name": "Tip Calculator",
+    "path": "Projects/Tip Calculator/index.html",
+    "icon": "🧮",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:30.238Z"
+  },
+  {
+    "id": 108,
+    "name": "To-Do List",
+    "path": "Projects/To-Do List/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:30.528Z"
+  },
+  {
+    "id": 109,
+    "name": "Toast Notification Dashboard",
+    "path": "Projects/Toast Notification Dashboard/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:30.407Z"
+  },
+  {
+    "id": 110,
+    "name": "Travel Landing Page",
+    "path": "Projects/Travel Landing Page/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:30.675Z"
+  },
+  {
+    "id": 111,
+    "name": "Typing Speed Test",
+    "path": "Projects/Typing Speed Test/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:30.734Z"
+  },
+  {
+    "id": 112,
+    "name": "Video Gallery",
+    "path": "Projects/Video Gallery/index.html",
+    "icon": "🖼️",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:30.875Z"
+  },
+  {
+    "id": 113,
+    "name": "Weather App",
+    "path": "Projects/Weather App/index.html",
+    "icon": "🌦️",
+    "hasProject": true,
+    "category": "App",
+    "createdAt": "2026-12-04T17:05:31.052Z"
+  },
+  {
+    "id": 114,
+    "name": "WebFest 2026  Tech Event",
+    "path": "Projects/WebFest 2026  Tech Event/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:31.148Z"
+  },
+  {
+    "id": 115,
+    "name": "WoodCraft Furniture Store",
+    "path": "Projects/WoodCraft Furniture Store/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:31.259Z"
+  },
+  {
+    "id": 116,
+    "name": "Word Counter",
+    "path": "Projects/Word Counter/index.html",
+    "icon": "📁",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:31.376Z"
+  },
+  {
+    "id": 117,
+    "name": "Writer's Journal  Personal Blog",
+    "path": "Projects/Writer's Journal  Personal Blog/index.html",
+    "icon": "📝",
+    "hasProject": true,
+    "category": "Tool",
+    "createdAt": "2026-12-04T17:05:31.501Z"
+  }
+]

@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff, #f5f3ff);
+  color: #222;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.content {
+  width: 100%;
+  max-width: 650px;
+  background: white;
+  padding: 50px 35px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08);
+}
+
+.tag {
+  display: inline-block;
+  color: #7c3aed;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.content p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.toast-btn {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.toast-btn:hover {
+  transform: translateY(-4px);
+  filter: brightness(0.92);
+}
+
+.success {
+  background: #16a34a;
+}
+
+.error {
+  background: #dc2626;
+}
+
+.warning {
+  background: #e59b08;
+}
+
+.info {
+  background: #2563eb;
+}
+
+/* Toast Container */
+
+.toast-container {
+  position: fixed;
+  top: 25px;
+  right: 25px;
+  width: min(360px, calc(100% - 40px));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1000;
+}
+
+/* Toast Notification */
+
+.toast {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 18px;
+  padding-right: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.14);
+  border-left: 5px solid;
+  animation: slideIn 0.4s ease forwards;
+  overflow: hidden;
+}
+
+.toast.success-toast {
+  border-color: #16a34a;
+}
+
+.toast.error-toast {
+  border-color: #dc2626;
+}
+
+.toast.warning-toast {
+  border-color: #e59b08;
+}
+
+.toast.info-toast {
+  border-color: #2563eb;
+}
+
+.toast-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.success-toast .toast-icon {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.error-toast .toast-icon {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.warning-toast .toast-icon {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.info-toast .toast-icon {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.toast-message {
+  flex: 1;
+}
+
+.toast-message h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.toast-message p {
+  font-size: 13px;
+  color: #777;
+  line-height: 1.5;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: none;
+  background: transparent;
+  color: #888;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  color: #222;
+}
+
+/* Progress Bar */
+
+.toast-progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  background: #ddd;
+  transform-origin: left;
+  animation: progress 4s linear forwards;
+}
+
+.success-toast .toast-progress {
+  background: #16a34a;
+}
+
+.error-toast .toast-progress {
+  background: #dc2626;
+}
+
+.warning-toast .toast-progress {
+  background: #e59b08;
+}
+
+.info-toast .toast-progress {
+  background: #2563eb;
+}
+
+/* Animations */
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideOut {
+  to {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+
+@keyframes progress {
+  from {
+    transform: scaleX(1);
+  }
+
+  to {
+    transform: scaleX(0);
+  }
+}
+
+.toast.hide {
+  animation: slideOut 0.35s ease forwards;
+}
+
+@media (max-width: 500px) {
+  .content {
+    padding: 35px 20px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  .toast-container {
+    top: 15px;
+    right: 10px;
+    width: calc(100% - 20px);
+  }
+
+  .toast-btn {
+    width: 100%;
+  }
+}

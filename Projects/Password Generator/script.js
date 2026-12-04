@@ -1,0 +1,4 @@
+const result=document.querySelector("#result");
+document.querySelector("#generate").onclick=()=>{let chars="";if(document.querySelector("#upper").checked)chars+="ABCDEFGHIJKLMNOPQRSTUVWXYZ";if(document.querySelector("#lower").checked)chars+="abcdefghijklmnopqrstuvwxyz";if(document.querySelector("#numbers").checked)chars+="0123456789";if(document.querySelector("#symbols").checked)chars+="!@#$%^&*()-_=+";
+const len=Number(document.querySelector("#length").value);if(!chars||len<4||len>64){result.textContent="Choose character types and a length from 4 to 64.";return}let pass="";for(let i=0;i<len;i++)pass+=chars[Math.floor(Math.random()*chars.length)];result.textContent=pass};
+document.querySelector("#copy").onclick=async()=>{if(result.textContent)try{await navigator.clipboard.writeText(result.textContent);alert("Password copied")}catch{alert("Could not copy password")}};

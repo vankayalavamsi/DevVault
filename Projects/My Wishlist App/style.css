@@ -1,0 +1,418 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f7f6fc;
+  color: #29283d;
+  padding: 40px 20px;
+}
+
+.wishlist-app {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Header */
+
+.app-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.logo {
+  width: 65px;
+  height: 65px;
+  background: #eeeaff;
+  color: #7964df;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 38px;
+  margin: 0 auto 20px;
+}
+
+.eyebrow {
+  color: #8b78e6;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.app-header h1 {
+  font-size: 38px;
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.app-header p {
+  color: #9998a9;
+  font-size: 14px;
+}
+
+/* Statistics */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border: 1px solid #eeedf5;
+  box-shadow: 0 5px 20px rgba(40, 35, 80, 0.03);
+}
+
+.stat-icon {
+  width: 43px;
+  height: 43px;
+  background: #f0edff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.stat-card h2 {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.stat-card p {
+  font-size: 11px;
+  color: #9998a9;
+}
+
+/* Form Section */
+
+.form-section,
+.list-section {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid #eeedf5;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(40, 35, 80, 0.03);
+}
+
+.form-section h2,
+.list-header h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+#wishlistForm {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr auto;
+  align-items: end;
+  gap: 13px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.input-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6f7082;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e8e7ef;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 12px;
+  outline: none;
+  background: white;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #8b78e6;
+}
+
+.add-btn {
+  padding: 14px 20px;
+  background: #7964df;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.add-btn:hover {
+  background: #6550ca;
+  transform: translateY(-2px);
+}
+
+/* List Header */
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.list-header h2 {
+  margin-bottom: 6px;
+}
+
+.list-header p {
+  font-size: 12px;
+  color: #9998a9;
+}
+
+#itemBadge {
+  background: #f0edff;
+  color: #7964df;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Toolbar */
+
+.toolbar {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.toolbar input,
+.toolbar select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e8e7ef;
+  border-radius: 9px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+  background: white;
+  color: #55566a;
+}
+
+.toolbar input:focus,
+.toolbar select:focus {
+  border-color: #8b78e6;
+}
+
+/* Wishlist Items */
+
+#wishlistList {
+  list-style: none;
+}
+
+.wishlist-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px;
+  border: 1px solid #efedf5;
+  border-radius: 11px;
+  margin-bottom: 12px;
+  transition: 0.2s;
+}
+
+.wishlist-item:hover {
+  background: #faf9ff;
+  border-color: #e3defd;
+}
+
+.item-icon {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  background: #f0edff;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 21px;
+}
+
+.item-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.item-details h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+  overflow-wrap: anywhere;
+}
+
+.item-details p {
+  font-size: 11px;
+  color: #9998a9;
+}
+
+.item-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-badge {
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.pending {
+  background: #fff3d9;
+  color: #d79518;
+}
+
+.purchased {
+  background: #e2f8eb;
+  color: #169b55;
+}
+
+.action-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.complete-btn {
+  background: #e7f8ee;
+  color: #169b55;
+}
+
+.complete-btn:hover {
+  background: #c9f1d9;
+}
+
+.remove-btn {
+  background: #fff0f0;
+  color: #e35d5d;
+}
+
+.remove-btn:hover {
+  background: #ffdddd;
+}
+
+.wishlist-item.is-purchased .item-details h3 {
+  text-decoration: line-through;
+  color: #a5a5b1;
+}
+
+/* Empty Message */
+
+.empty-state {
+  text-align: center;
+  padding: 45px 15px;
+  color: #9998a9;
+}
+
+.empty-state span {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.empty-state h3 {
+  color: #55566a;
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+.empty-state p {
+  font-size: 12px;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  color: #aaa8b8;
+  font-size: 12px;
+  padding: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+  body {
+    padding: 25px 14px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 15px;
+  }
+
+  #wishlistForm {
+    grid-template-columns: 1fr;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+
+  .toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .form-section,
+  .list-section {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-header h1 {
+    font-size: 30px;
+  }
+
+  .wishlist-item {
+    flex-wrap: wrap;
+  }
+
+  .item-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .list-header {
+    align-items: flex-start;
+    gap: 10px;
+  }
+}

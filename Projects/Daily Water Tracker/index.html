@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Water Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="water-app">
+    <h1>Water Tracker</h1>
+
+    <p>Daily Goal: <strong id="goalValue">2.0L</strong></p>
+
+    <button id="addGlassBtn" type="button">Add Glass (250ml)</button>
+    <button id="resetBtn" type="button" class="secondary">Reset</button>
+
+    <p>Consumed: <span id="consumedValue">0.0L</span></p>
+    <p>Remaining: <span id="remainingValue">2.0L</span></p>
+
+    <div class="progress-bar">
+      <div id="progressFill"></div>
+    </div>
+  </main>
+</body>
+</html>

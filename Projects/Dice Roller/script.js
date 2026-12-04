@@ -1,0 +1,2 @@
+const result=document.querySelector("#result"),history=document.querySelector("#history");let rolls=[];
+document.querySelector("#roll").onclick=()=>{const n=Number(document.querySelector("#amount").value),values=[];for(let i=0;i<n;i++)values.push(Math.floor(Math.random()*6)+1);const total=values.reduce((a,b)=>a+b,0);result.textContent=`Dice: ${values.join(" and ")} | Total: ${total}`;rolls.unshift(`${values.join("+")} = ${total}`);rolls=rolls.slice(0,8);history.replaceChildren();rolls.forEach(x=>{const li=document.createElement("li");li.textContent=x;history.append(li)})};

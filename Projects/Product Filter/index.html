@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Filter</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="product-page">
+    <h1>Featured Products</h1>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all" type="button">All</button>
+      <button class="filter-btn" data-filter="electronics" type="button">Electronics</button>
+      <button class="filter-btn" data-filter="clothing" type="button">Clothing</button>
+      <button class="filter-btn" data-filter="shoes" type="button">Shoes</button>
+    </div>
+
+    <div id="productList" class="product-grid"></div>
+  </main>
+</body>
+</html>

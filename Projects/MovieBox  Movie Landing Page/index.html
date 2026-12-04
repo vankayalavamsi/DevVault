@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieBox | Movie Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">MOVIE<span>BOX.</span></a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#trending">Trending</a>
+        <a href="#genres">Genres</a>
+        <a href="#awards">Awards</a>
+      </div>
+
+      <a href="#trending" class="nav-btn">Explore Movies</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-tag">NOW SHOWING</span>
+        <h1>Epic stories.<br>Big screens.</h1>
+        <p>
+          Discover unforgettable stories, legendary characters,
+          and cinematic experiences worth watching.
+        </p>
+
+        <button class="btn" id="trailerBtn">
+          ▶ Watch Trailer
+        </button>
+
+        <a href="#trending" class="explore-btn">
+          Explore Movies ↓
+        </a>
+      </div>
+
+      <div class="hero-label">
+        <span>THE MAGIC OF CINEMA</span>
+      </div>
+    </section>
+
+    <!-- Trending Movies -->
+    <section class="section" id="trending">
+
+      <div class="section-heading">
+        <div>
+          <p class="subtitle">YOUR NEXT FAVORITE</p>
+          <h2>Popular Movies</h2>
+        </div>
+
+        <p>Stories everyone is talking about.</p>
+      </div>
+
+      <!-- Genre Filters -->
+      <div class="filter-buttons" id="genres">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="action">Action</button>
+        <button class="filter-btn" data-filter="drama">Drama</button>
+        <button class="filter-btn" data-filter="thriller">Thriller</button>
+      </div>
+
+      <div class="card-grid">
+
+        <div class="movie-card" data-category="action">
+          <div class="poster">
+            <img
+              src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=700"
+              alt="Skyline movie poster"
+            >
+            <span class="movie-badge">TRENDING</span>
+          </div>
+
+          <div class="movie-info">
+            <div class="rating">★ 8.7/10</div>
+            <h3>Skyline</h3>
+            <p>Action • Adventure • 2026</p>
+            <button class="movie-btn" data-title="Skyline">
+              View Details
+            </button>
+          </div>
+        </div>
+
+        <div class="movie-card" data-category="drama">
+          <div class="poster">
+            <img
+              src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=700"
+              alt="Ocean Echo movie poster"
+            >
+            <span class="movie-badge">POPULAR</span>
+          </div>
+
+          <div class="movie-info">
+            <div class="rating">★ 8.4/10</div>
+            <h3>Ocean Echo</h3>
+            <p>Drama • Romance • 2026</p>
+            <button class="movie-btn" data-title="Ocean Echo">
+              View Details
+            </button>
+          </div>
+        </div>
+
+        <div class="movie-card" data-category="thriller">
+          <div class="poster">
+            <img
+              src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=700"
+              alt="Night Run movie poster"
+            >
+            <span class="movie-badge">TOP RATED</span>
+          </div>
+
+          <div class="movie-info">
+            <div class="rating">★ 8.2/10</div>
+            <h3>Night Run</h3>
+            <p>Thriller • Mystery • 2026</p>
+            <button class="movie-btn" data-title="Night Run">
+              View Details
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Awards Banner -->
+    <section class="awards" id="awards">
+      <p class="subtitle">CELEBRATING GREAT CINEMA</p>
+      <h2>Every frame tells a story.</h2>
+      <p>
+        Discover powerful performances, unforgettable soundtracks,
+        and award-worthy filmmaking.
+      </p>
+      <a href="#trending" class="btn">Discover Movies</a>
+    </section>
+
+    <!-- Trailer Modal -->
+    <div class="modal" id="trailerModal">
+      <div class="modal-content">
+        <button class="close-btn" id="closeTrailer" aria-label="Close trailer">
+          &times;
+        </button>
+
+        <h2>MovieBox Trailer</h2>
+
+        <div class="video-container">
+          <iframe
+            id="trailerFrame"
+            src=""
+            title="Movie trailer"
+            allow="autoplay; encrypted-media; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <p>Enjoy the magic of cinema!</p>
+      </div>
+    </div>
+
+    <!-- Movie Details Modal -->
+    <div class="modal" id="detailsModal">
+      <div class="details-content">
+        <button class="close-btn" id="closeDetails" aria-label="Close details">
+          &times;
+        </button>
+        <p class="subtitle">MOVIE DETAILS</p>
+        <h2 id="detailTitle"></h2>
+        <p id="detailDescription"></p>
+        <button class="btn" id="detailCloseBtn">Close</button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h2>MOVIE<span>BOX.</span></h2>
+    <p>Experience stories beyond imagination.</p>
+    <p>© 2026 MovieBox. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz With Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="quiz-card">
+
+        <div class="quiz-header">
+            <h1>🧠 Quick Quiz</h1>
+            <p>Test your knowledge!</p>
+        </div>
+
+        <div class="quiz-info">
+            <span id="questionCount">Question 1 / 10</span>
+            <span id="timer">⏱ 15s</span>
+        </div>
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <h2 id="question">Loading question...</h2>
+
+        <div class="answers" id="answers">
+            <!-- Answer buttons are added using JavaScript -->
+        </div>
+
+        <p id="feedback"></p>
+
+        <div class="quiz-footer">
+            <p id="score">Score: 0</p>
+            <button id="nextBtn" disabled>Next Question →</button>
+        </div>
+
+        <div id="resultScreen" class="result-screen hidden">
+            <h2>🎉 Quiz Completed!</h2>
+            <p id="finalScore"></p>
+            <p id="resultMessage"></p>
+            <button id="restartBtn">Play Again ↻</button>
+        </div>
+
+    </main>
+
+</body>
+</html>

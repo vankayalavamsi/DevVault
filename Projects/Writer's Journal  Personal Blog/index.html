@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Writer's Journal | Personal Blog</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">Writer's <span>Journal</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#blog">Blog</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Featured Section -->
+    <section class="featured" id="home">
+      <div class="featured-content">
+        <p class="tagline">FEATURED STORY</p>
+        <h1>How to Build a Consistent Learning Habit</h1>
+        <p class="featured-description">
+          Small steps every day can create big changes.
+          Discover simple ways to make learning a daily habit.
+        </p>
+        <button class="btn" id="featuredBtn">Read Article</button>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section categories-section" id="categories">
+      <p class="section-tag">EXPLORE TOPICS</p>
+      <h2>Blog Categories</h2>
+
+      <div class="category-list">
+        <button class="category-btn active" data-category="all">All Posts</button>
+        <button class="category-btn" data-category="learning">Learning</button>
+        <button class="category-btn" data-category="design">Design</button>
+        <button class="category-btn" data-category="coding">Coding</button>
+      </div>
+    </section>
+
+    <!-- Latest Posts -->
+    <section class="section blog-section" id="blog">
+      <p class="section-tag">FRESH IDEAS</p>
+      <h2>Latest Blog Posts</h2>
+
+      <div class="card-grid" id="postGrid">
+
+        <article class="card" data-category="learning">
+          <div class="post-image">
+            <img
+              src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=700"
+              alt="Books and study materials"
+            >
+          </div>
+
+          <div class="post-content">
+            <span class="post-category">LEARNING</span>
+            <h3>Learning with Small Projects</h3>
+            <p>Why short daily tasks help beginners improve faster.</p>
+            <button class="read-more"
+              data-title="Learning with Small Projects"
+              data-text="Starting with small projects is one of the best ways to learn. Instead of trying to build a complicated application immediately, create simple projects like a calculator, to-do list, or quiz app. Practice regularly, understand your mistakes, and gradually increase the difficulty. Small achievements build confidence and help you develop practical skills.">
+              Read More →
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-category="design">
+          <div class="post-image">
+            <img
+              src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=700"
+              alt="Creative workspace"
+            >
+          </div>
+
+          <div class="post-content">
+            <span class="post-category">DESIGN</span>
+            <h3>Designing Simple Interfaces</h3>
+            <p>Less clutter often leads to a better user experience.</p>
+            <button class="read-more"
+              data-title="Designing Simple Interfaces"
+              data-text="A good interface should be easy to understand and use. Choose a consistent color palette, readable fonts, and enough spacing between elements. Avoid unnecessary decorations and focus on what users need. Simple design helps people find information quickly and makes websites more enjoyable to use.">
+              Read More →
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-category="coding">
+          <div class="post-image">
+            <img
+              src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=700"
+              alt="Programming code on screen"
+            >
+          </div>
+
+          <div class="post-content">
+            <span class="post-category">CODING</span>
+            <h3>Writing Cleaner Code</h3>
+            <p>Readable code is easier to maintain and debug.</p>
+            <button class="read-more"
+              data-title="Writing Cleaner Code"
+              data-text="Writing clean code makes development easier. Use meaningful variable names, keep functions focused on one task, and organize your files properly. Add comments when they explain something important. Clean code saves time when you return to a project later or work with other developers.">
+              Read More →
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- About Author -->
+    <section class="section about-section" id="about">
+      <div class="author-image">
+        <img
+          src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600"
+          alt="Blog author portrait"
+        >
+      </div>
+
+      <div class="author-content">
+        <p class="section-tag">ABOUT THE AUTHOR</p>
+        <h2>Hello, I'm the Writer!</h2>
+
+        <p>
+          Welcome to Writer's Journal. I write about design,
+          creativity, technology, and practical frontend learning.
+        </p>
+
+        <p>
+          My goal is to share useful ideas, simple tutorials,
+          and experiences that help people learn something new
+          every day.
+        </p>
+
+        <a href="#blog" class="btn">Explore My Articles</a>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter section">
+      <p class="section-tag">STAY UPDATED</p>
+      <h2>Subscribe to Our Newsletter</h2>
+      <p>Get fresh ideas and articles delivered to your inbox.</p>
+
+      <form id="newsletterForm">
+        <input
+          type="email"
+          id="newsletterEmail"
+          placeholder="Enter your email address"
+          required
+        >
+        <button type="submit" class="btn">Subscribe</button>
+      </form>
+
+      <p id="newsletterMessage" aria-live="polite"></p>
+    </section>
+
+  </main>
+
+  <!-- Article Popup -->
+  <div class="modal" id="articleModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal" aria-label="Close">
+        &times;
+      </button>
+
+      <p class="section-tag">WRITER'S JOURNAL</p>
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h3>Writer's <span>Journal</span></h3>
+    <p>Ideas, creativity, and learning every day.</p>
+    <p>© 2026 Writer's Journal. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

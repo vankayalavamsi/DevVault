@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WoodCraft Furniture Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">WoodCraft</div>
+
+    <div class="cart">
+      🛒 Cart: <span id="cartCount">0</span>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#products">Products</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Beautiful Furniture for Your Home</h1>
+      <p>Make your home comfortable with our quality furniture.</p>
+      <a href="#products" class="shop-btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories-section" id="categories">
+    <h2>Our Furniture Categories</h2>
+
+    <div class="categories">
+      <button class="category-btn active" data-category="all">All</button>
+      <button class="category-btn" data-category="sofa">Sofas</button>
+      <button class="category-btn" data-category="chair">Chairs</button>
+      <button class="category-btn" data-category="table">Tables</button>
+      <button class="category-btn" data-category="bed">Beds</button>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="products-section" id="products">
+    <h2>Featured Furniture</h2>
+    <p class="section-description">Explore our popular furniture collection.</p>
+
+    <div class="products" id="productList"></div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <h2>About WoodCraft</h2>
+    <p>
+      WoodCraft is your destination for beautiful and comfortable furniture.
+      We offer quality furniture for living rooms, bedrooms, and offices
+      at affordable prices.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <h2>WoodCraft Furniture</h2>
+    <p>Quality Furniture for Every Home</p>
+    <p>Email: support@woodcraft.com</p>
+    <p>Phone: +91 98765 43210</p>
+    <p class="copyright">© 2026 WoodCraft. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Product Details Popup -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <button class="close-btn" id="closeModal">&times;</button>
+
+      <img src="" alt="Product" id="modalImage">
+
+      <div class="modal-details">
+        <h2 id="modalName"></h2>
+        <p id="modalDescription"></p>
+        <h3 id="modalPrice"></h3>
+
+        <button id="modalAddCart" class="add-btn">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

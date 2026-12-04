@@ -1,0 +1,284 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fffaf3;
+  color: #333;
+}
+
+/* Header */
+.header {
+  background: #1c1917;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  max-width: 1150px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #fbbf24;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #fbbf24;
+}
+
+/* Hero */
+.hero {
+  min-height: 550px;
+  display: flex;
+  align-items: center;
+  padding: 60px 10%;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80");
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+  justify-content: center;
+}
+
+.hero-text {
+  color: white;
+  max-width: 700px;
+}
+
+.hero-text p {
+  color: #fbbf24;
+  font-size: 20px;
+  margin-bottom: 18px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #d97706;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #b45309;
+  transform: translateY(-3px);
+}
+
+/* Sections */
+.section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 75px 25px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 34px;
+  color: #78350f;
+  margin-bottom: 25px;
+}
+
+.section > p {
+  color: #666;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* Menu Cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  border-bottom: 4px solid #d97706;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  color: #78350f;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.card-grid .card p:first-of-type {
+  font-weight: bold;
+  color: #d97706;
+}
+
+/* Opening Hours */
+#hours ul {
+  list-style: none;
+  max-width: 450px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+#hours li {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  color: #555;
+}
+
+#hours li:last-child {
+  border-bottom: none;
+}
+
+/* Contact */
+#contact p {
+  margin: 12px 0;
+}
+
+/* Footer */
+.footer {
+  background: #1c1917;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* Booking Popup */
+.booking-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 2000;
+}
+
+.booking-modal.hidden {
+  display: none;
+}
+
+.booking-content {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.booking-content h2 {
+  color: #78350f;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.booking-content input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.booking-content button {
+  width: 100%;
+}
+
+.close-modal {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  width: auto !important;
+  border: none;
+  background: none;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 430px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .section {
+    padding: 50px 20px;
+  }
+}

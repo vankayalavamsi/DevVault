@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Planner App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="planner">
+
+    <h1>📅 Daily Planner</h1>
+
+    <p>Plan your day and track your activities.</p>
+
+    <form id="plannerForm">
+
+      <input
+        type="text"
+        id="activityInput"
+        placeholder="Enter an activity..."
+        required
+      >
+
+      <input
+        type="time"
+        id="timeInput"
+      >
+
+      <button type="submit">Add Plan</button>
+
+    </form>
+
+    <h2>My Daily Activities</h2>
+
+    <ul id="planList">
+      <!-- Activities appear here -->
+    </ul>
+
+  </main>
+
+</body>
+</html>

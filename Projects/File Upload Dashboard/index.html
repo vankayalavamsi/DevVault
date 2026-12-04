@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File Upload Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <main class="upload-container">
+
+    <header class="header">
+      <div class="logo">UP</div>
+      <div>
+        <h1>File Upload</h1>
+        <p>Upload and manage your files easily.</p>
+      </div>
+    </header>
+
+    <section class="upload-card">
+
+      <div class="card-heading">
+        <h2>Upload your files</h2>
+        <span class="secure-badge">🔒 Secure Upload</span>
+      </div>
+
+      <!-- Drag and Drop Area -->
+      <div class="drop-zone" id="dropZone">
+
+        <input
+          type="file"
+          id="fileInput"
+          multiple
+          hidden
+        >
+
+        <div class="upload-icon">☁️</div>
+
+        <h3>Drag & Drop Your Files Here</h3>
+
+        <p>or click the button below to browse files</p>
+
+        <button type="button" class="browse-btn" id="browseBtn">
+          Select Files
+        </button>
+
+        <span class="file-limit">
+          Maximum file size: 10 MB per file
+        </span>
+
+      </div>
+
+      <!-- Upload Summary -->
+      <div class="upload-summary">
+        <div>
+          <h3>Selected Files</h3>
+          <p id="fileCount">0 files selected</p>
+        </div>
+
+        <button id="clearAllBtn" class="clear-btn" disabled>
+          Clear All
+        </button>
+      </div>
+
+      <!-- File List -->
+      <div class="file-list" id="fileList">
+
+        <div class="empty-state" id="emptyState">
+          <span>📁</span>
+          <p>No files selected yet</p>
+        </div>
+
+      </div>
+
+      <!-- Upload Button -->
+      <button id="uploadBtn" class="upload-btn" disabled>
+        ⬆ Upload Files
+      </button>
+
+      <div class="upload-status" id="uploadStatus" aria-live="polite"></div>
+
+      <div class="overall-progress" id="overallProgress">
+        <div class="progress-info">
+          <span>Uploading files...</span>
+          <strong id="progressPercent">0%</strong>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+    </section>
+
+    <footer>
+      <p>Simple File Upload Manager · Frontend Demo</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>

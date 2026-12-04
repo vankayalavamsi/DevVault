@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PeakFit | Gym & Fitness</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">Peak<span>Fit</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#plans">Plans</a>
+        <a href="#register" class="nav-btn">Join Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="tagline">TRAIN HARDER. FEEL STRONGER.</p>
+        <h1>Build Your Body.<br>Transform Your Life.</h1>
+        <p class="hero-description">
+          Start your fitness journey with expert trainers,
+          powerful workouts, and a community that motivates you.
+        </p>
+        <a href="#register" class="btn">Join Now</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <p class="section-tag">WHO WE ARE</p>
+      <h2>Welcome to PeakFit</h2>
+      <p>
+        We help people build strength, stamina, and discipline
+        through focused training. Whether you're a beginner or
+        an experienced athlete, we're here to help you reach
+        your fitness goals.
+      </p>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="section">
+      <p class="section-tag">WHAT WE OFFER</p>
+      <h2>Our Workout Programs</h2>
+
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon">🏋️</div>
+          <h3>Strength Training</h3>
+          <p>Build muscle, improve strength, and increase power.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🏃</div>
+          <h3>Cardio Training</h3>
+          <p>Improve your stamina, heart health, and endurance.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🧘</div>
+          <h3>Yoga & Fitness</h3>
+          <p>Improve flexibility, balance, and mental wellness.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="section trainers">
+      <p class="section-tag">MEET THE TEAM</p>
+      <h2>Our Expert Trainers</h2>
+
+      <div class="card-grid">
+        <div class="card trainer-card">
+          <img
+            src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600"
+            alt="Fitness trainer David"
+          >
+          <h3>David</h3>
+          <p>Strength Coach</p>
+        </div>
+
+        <div class="card trainer-card">
+          <img
+            src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600"
+            alt="Fitness trainer Alicia"
+          >
+          <h3>Alicia</h3>
+          <p>Yoga & Fitness Coach</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership Plans -->
+    <section id="plans" class="section">
+      <p class="section-tag">CHOOSE YOUR PLAN</p>
+      <h2>Membership Plans</h2>
+
+      <div class="card-grid">
+        <div class="card plan-card">
+          <h3>Basic Plan</h3>
+          <h2>$29<span>/month</span></h2>
+          <p>✔ Gym access</p>
+          <p>✔ Basic equipment</p>
+          <p>✔ Locker facility</p>
+          <a href="#register" class="btn">Choose Plan</a>
+        </div>
+
+        <div class="card plan-card premium">
+          <div class="popular">POPULAR</div>
+          <h3>Premium Plan</h3>
+          <h2>$59<span>/month</span></h2>
+          <p>✔ Full gym access</p>
+          <p>✔ Personal trainer</p>
+          <p>✔ All workout programs</p>
+          <a href="#register" class="btn">Choose Plan</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="section register">
+      <p class="section-tag">START TODAY</p>
+      <h2>Join PeakFit Today</h2>
+      <p>Take the first step toward a stronger and healthier you.</p>
+
+      <form id="registerForm">
+        <input
+          type="text"
+          id="fullName"
+          placeholder="Full Name"
+          required
+        >
+
+        <input
+          type="email"
+          id="email"
+          placeholder="Email Address"
+          required
+        >
+
+        <button type="submit" class="btn">Register Now</button>
+
+        <p id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h3>Peak<span>Fit</span></h3>
+    <p>Train hard. Stay strong. Live better.</p>
+    <p>© 2026 PeakFit. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

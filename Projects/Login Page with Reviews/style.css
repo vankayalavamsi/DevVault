@@ -1,0 +1,407 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.auth-shell {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 650px;
+    background: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+/* Reviews Section */
+
+.reviews {
+    background: linear-gradient(145deg, #4338ca, #7c3aed);
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.brand {
+    font-size: 25px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-icon {
+    background: white;
+    color: #5b45d6;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+}
+
+.review-content {
+    margin: 40px 0;
+}
+
+.quote-icon {
+    font-size: 65px;
+    line-height: 1;
+    opacity: 0.5;
+}
+
+.review-content h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.review-description {
+    color: #e0e7ff;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.review {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.stars {
+    color: #facc15;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.review > p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #f8fafc;
+}
+
+.review-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    background: white;
+    color: #5b45d6;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+.review-user h4 {
+    font-size: 14px;
+}
+
+.review-user span {
+    font-size: 12px;
+    color: #ddd6fe;
+}
+
+.review-dots {
+    display: flex;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.review-dots span {
+    width: 8px;
+    height: 8px;
+    border-radius: 10px;
+    background: #a78bfa;
+}
+
+.review-dots .active {
+    width: 25px;
+    background: white;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #ddd6fe;
+}
+
+/* Login Section */
+
+.login-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 390px;
+}
+
+.mobile-logo {
+    display: none;
+    color: #5b45d6;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.welcome-icon {
+    width: 55px;
+    height: 55px;
+    background: #ede9fe;
+    border-radius: 15px;
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.login-card h1 {
+    font-size: 30px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Form */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #334155;
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #6d5ce7;
+    box-shadow: 0 0 0 3px rgba(109, 92, 231, 0.12);
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 65px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #6d5ce7;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    margin: 5px 0 25px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+}
+
+.remember input {
+    accent-color: #6d5ce7;
+}
+
+a {
+    color: #6d5ce7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #6d5ce7, #8b5cf6);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 20px rgba(109, 92, 231, 0.3);
+}
+
+.message {
+    font-size: 13px;
+    margin-top: 12px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.message.success {
+    color: #16a34a;
+}
+
+.message.error {
+    color: #dc2626;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #e2e8f0;
+}
+
+.google-btn {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: white;
+    font-size: 14px;
+    font-weight: bold;
+    color: #334155;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.google-btn:hover {
+    background: #f8fafc;
+    border-color: #6d5ce7;
+}
+
+.google-icon {
+    font-size: 18px;
+    color: #4285f4;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.signup-text {
+    text-align: center;
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 25px;
+}
+
+.security-note {
+    text-align: center;
+    font-size: 12px;
+    color: #94a3b8;
+    margin-top: 25px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 850px) {
+    .auth-shell {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .reviews {
+        display: none;
+    }
+
+    .login-section {
+        padding: 40px 30px;
+    }
+
+    .mobile-logo {
+        display: block;
+    }
+}
+
+@media (max-width: 450px) {
+    body {
+        padding: 12px;
+    }
+
+    .auth-shell {
+        border-radius: 15px;
+    }
+
+    .login-section {
+        padding: 30px 20px;
+    }
+
+    .login-card h1 {
+        font-size: 26px;
+    }
+
+    .form-options {
+        font-size: 11px;
+    }
+}

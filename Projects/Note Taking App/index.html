@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Note Taking App</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="app-shell">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-icon">📝</span>
+        <h2>My Notes</h2>
+      </div>
+
+      <button id="newNoteBtn" class="new-note-btn">
+        + Create New Note
+      </button>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search notes..." />
+      </div>
+
+      <div class="notes-heading">
+        <h3>YOUR NOTES</h3>
+        <span id="noteCount">0</span>
+      </div>
+
+      <ul id="noteList"></ul>
+
+      <div class="sidebar-footer">
+        <span>✨ Your ideas, organized.</span>
+      </div>
+    </aside>
+
+    <!-- Main Editor -->
+    <main class="editor">
+
+      <header class="editor-header">
+        <div>
+          <span class="editor-label">NOTE EDITOR</span>
+          <p id="lastSaved">Ready to write</p>
+        </div>
+
+        <button id="deleteNoteBtn" class="delete-btn">
+          🗑 Delete
+        </button>
+      </header>
+
+      <div class="editor-content">
+        <input
+          id="noteTitle"
+          type="text"
+          placeholder="Give your note a title..."
+          maxlength="100"
+        />
+
+        <div class="editor-divider"></div>
+
+        <textarea
+          id="noteContent"
+          placeholder="Start writing your thoughts here..."
+        ></textarea>
+      </div>
+
+      <footer class="editor-footer">
+        <span id="wordCount">0 words</span>
+        <span>Saved automatically ✓</span>
+      </footer>
+
+    </main>
+
+  </div>
+
+</body>
+</html>

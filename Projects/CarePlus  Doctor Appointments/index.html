@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarePlus | Doctor Appointments</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">Care<span>Plus.</span></a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#doctors">Doctors</a>
+        <a href="#specialties">Specialties</a>
+        <a href="#appointments">Appointments</a>
+      </div>
+
+      <a href="#appointments" class="nav-btn">Book Appointment</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="subtitle">YOUR HEALTH, OUR PRIORITY</p>
+        <h1>Healthcare that<br>fits your life.</h1>
+        <p class="hero-description">
+          Get access to experienced doctors and quality healthcare.
+          Your journey to better health starts here.
+        </p>
+        <a href="#appointments" class="btn">Book Your Visit →</a>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+      <div class="feature">
+        <span>👨‍⚕️</span>
+        <h3>Expert Doctors</h3>
+        <p>Experienced healthcare professionals.</p>
+      </div>
+
+      <div class="feature">
+        <span>📅</span>
+        <h3>Easy Booking</h3>
+        <p>Schedule appointments with ease.</p>
+      </div>
+
+      <div class="feature">
+        <span>❤️</span>
+        <h3>Patient Care</h3>
+        <p>Care and support focused on you.</p>
+      </div>
+    </section>
+
+    <!-- Doctors -->
+    <section class="section" id="doctors">
+      <div class="section-heading">
+        <div>
+          <p class="subtitle">MEET OUR SPECIALISTS</p>
+          <h2>Our Doctors</h2>
+        </div>
+        <p>Professional care from experienced doctors.</p>
+      </div>
+
+      <div class="card-grid">
+
+        <div class="doctor-card">
+          <img
+            src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=700"
+            alt="Doctor portrait"
+          >
+
+          <div class="doctor-info">
+            <span class="specialty-tag">CARDIOLOGY</span>
+            <h3>Dr. Parker</h3>
+            <p>Cardiology Specialist</p>
+            <a href="#appointments" class="doctor-btn" data-specialty="Cardiology">
+              Book Appointment
+            </a>
+          </div>
+        </div>
+
+        <div class="doctor-card">
+          <img
+            src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=700"
+            alt="Doctor portrait"
+          >
+
+          <div class="doctor-info">
+            <span class="specialty-tag">FAMILY MEDICINE</span>
+            <h3>Dr. Mills</h3>
+            <p>Family Medicine Specialist</p>
+            <a href="#appointments" class="doctor-btn" data-specialty="Family Medicine">
+              Book Appointment
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Specialties -->
+    <section class="specialties" id="specialties">
+      <p class="subtitle">HEALTHCARE SERVICES</p>
+      <h2>Our Specialties</h2>
+
+      <div class="specialty-grid">
+        <div class="specialty-box">
+          <span>❤️</span>
+          <h3>Cardiology</h3>
+          <p>Heart health and cardiovascular care.</p>
+        </div>
+
+        <div class="specialty-box">
+          <span>🩺</span>
+          <h3>Family Medicine</h3>
+          <p>Healthcare support for all ages.</p>
+        </div>
+
+        <div class="specialty-box">
+          <span>🧬</span>
+          <h3>General Health</h3>
+          <p>Routine checkups and health guidance.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment Form -->
+    <section class="appointment-section section" id="appointments">
+
+      <div class="appointment-info">
+        <p class="subtitle">LET'S TAKE CARE OF YOU</p>
+        <h2>Book an Appointment</h2>
+        <p>
+          Choose your preferred specialty and appointment date.
+          Our team can help you take the next step toward better health.
+        </p>
+
+        <div class="contact-info">
+          <p>📞 +91 98765 43210</p>
+          <p>✉️ care@careplus.example</p>
+          <p>🕒 Monday - Saturday: 9 AM - 6 PM</p>
+        </div>
+      </div>
+
+      <form id="appointmentForm" class="appointment-form">
+
+        <label for="patientName">Your Name</label>
+        <input
+          type="text"
+          id="patientName"
+          placeholder="Enter your full name"
+          required
+        >
+
+        <label for="patientEmail">Email Address</label>
+        <input
+          type="email"
+          id="patientEmail"
+          placeholder="Enter your email"
+          required
+        >
+
+        <label for="patientPhone">Phone Number</label>
+        <input
+          type="tel"
+          id="patientPhone"
+          placeholder="Enter your phone number"
+          pattern="[0-9]{10}"
+          maxlength="10"
+          required
+        >
+
+        <label for="specialtySelect">Choose Specialty</label>
+        <select id="specialtySelect" required>
+          <option value="">Select a specialty</option>
+          <option value="Cardiology">Cardiology</option>
+          <option value="Family Medicine">Family Medicine</option>
+          <option value="General Health">General Health</option>
+        </select>
+
+        <label for="appointmentDate">Appointment Date</label>
+        <input type="date" id="appointmentDate" required>
+
+        <label for="appointmentTime">Preferred Time</label>
+        <select id="appointmentTime" required>
+          <option value="">Select a time</option>
+          <option value="09:00 AM">09:00 AM</option>
+          <option value="10:00 AM">10:00 AM</option>
+          <option value="11:00 AM">11:00 AM</option>
+          <option value="02:00 PM">02:00 PM</option>
+          <option value="03:00 PM">03:00 PM</option>
+          <option value="04:00 PM">04:00 PM</option>
+        </select>
+
+        <button type="submit" class="btn submit-btn">
+          Submit Appointment
+        </button>
+
+        <p id="message" aria-live="polite"></p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h2>CarePlus.</h2>
+    <p>Healthcare with compassion and care.</p>
+    <p>© 2026 CarePlus. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

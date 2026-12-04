@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ModeX | Fashion Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">Mode<span>X.</span></a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#women">Women</a>
+        <a href="#men">Men</a>
+        <a href="#accessories">Accessories</a>
+        <a href="#collection">New Arrivals</a>
+      </div>
+
+      <button class="cart-btn" id="cartBtn">
+        🛍️ Cart <span id="cartCount">0</span>
+      </button>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-text">
+        <p class="subtitle">NEW SEASON COLLECTION 2026</p>
+        <h1>Make a<br>statement.</h1>
+        <p class="hero-description">
+          Discover fashion that defines your personality.
+          Upgrade your wardrobe with our latest collection.
+        </p>
+        <a href="#collection" class="btn">Shop Collection →</a>
+      </div>
+    </section>
+
+    <section class="section" id="collection">
+      <div class="section-heading">
+        <div>
+          <p class="subtitle">HANDPICKED FOR YOU</p>
+          <h2>New Arrivals</h2>
+        </div>
+        <p>Explore our latest styles.</p>
+      </div>
+
+      <div class="card-grid">
+
+        <div class="card" id="women">
+          <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600" alt="Stylish blazer">
+          <div class="card-info">
+            <h3>Classic Blazer</h3>
+            <p class="price">₹2,499</p>
+            <button class="add-btn" data-name="Classic Blazer" data-price="2499">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="card" id="accessories">
+          <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600" alt="Leather handbag">
+          <div class="card-info">
+            <h3>Leather Bag</h3>
+            <p class="price">₹3,499</p>
+            <button class="add-btn" data-name="Leather Bag" data-price="3499">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="card" id="men">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Fashion sneakers">
+          <div class="card-info">
+            <h3>Classic Sneakers</h3>
+            <p class="price">₹2,799</p>
+            <button class="add-btn" data-name="Classic Sneakers" data-price="2799">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="promo">
+      <p class="subtitle">LIMITED TIME OFFER</p>
+      <h2>Seasonal Sale</h2>
+      <p>Up to 40% off selected pieces.</p>
+      <a href="#collection" class="btn light-btn">Explore Sale →</a>
+    </section>
+
+    <section class="cart-section" id="cartSection">
+      <h2>Your Shopping Cart</h2>
+
+      <div id="cartItems">
+        <p class="empty-cart">Your cart is currently empty.</p>
+      </div>
+
+      <div class="cart-total">
+        <h3>Total: <span id="cartTotal">₹0</span></h3>
+        <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+      </div>
+
+      <p id="cartMessage"></p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <h2>ModeX.</h2>
+    <p>Style is a way to express yourself.</p>
+    <p>© 2026 ModeX. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

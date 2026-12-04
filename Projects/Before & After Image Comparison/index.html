@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Before & After Image Comparison</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="page">
+    <header class="header">
+      <span class="eyebrow">IMAGE COMPARISON TOOL</span>
+      <h1>See the Difference<span>.</span></h1>
+      <p>Drag the slider to compare the before and after images.</p>
+    </header>
+
+    <section class="comparison-card">
+
+      <div class="compare-container" id="compareContainer">
+
+        <!-- Before Image -->
+        <img
+          class="before-image"
+          src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200"
+          alt="Before image"
+        >
+
+        <!-- After Image -->
+        <div class="overlay">
+          <img
+            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&sat=-100"
+            alt="After image"
+          >
+        </div>
+
+        <span class="image-label before-label">BEFORE</span>
+        <span class="image-label after-label">AFTER</span>
+
+        <!-- Slider Divider -->
+        <div class="divider">
+          <div class="slider-button">
+            <span>‹</span>
+            <span>›</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="instructions">
+        <span>←</span>
+        <p>Drag the handle to compare</p>
+        <span>→</span>
+      </div>
+
+    </section>
+
+    <footer>
+      <p>Interactive Before & After Comparison</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

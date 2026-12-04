@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f3ff;
+  font-family: Arial, sans-serif;
+}
+
+.reading-app {
+  width: 100%;
+  max-width: 550px;
+  padding: 30px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #4c1d95;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #7c3aed;
+}
+
+button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #7c3aed;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #6d28d9;
+}
+
+#bookList {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+#bookList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px;
+  margin-bottom: 12px;
+  background: #f5f3ff;
+  border: 1px solid #ddd6fe;
+  border-radius: 10px;
+}
+
+.book-info {
+  flex: 1;
+  min-width: 120px;
+}
+
+.book-info h3 {
+  margin: 0 0 5px;
+  color: #4c1d95;
+}
+
+.book-info p {
+  margin: 4px 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.status {
+  font-size: 13px;
+  font-weight: bold;
+  color: #7c3aed;
+}
+
+.delete-btn {
+  background: #dc2626;
+  padding: 8px 12px;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 480px) {
+  .reading-app {
+    padding: 20px;
+  }
+}

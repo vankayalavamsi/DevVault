@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0fdf4;
+  font-family: Arial, sans-serif;
+}
+
+.country-app {
+  width: 100%;
+  max-width: 520px;
+  background: white;
+  border: 1px solid #dcfce7;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #16a34a;
+  color: white;
+  cursor: pointer;
+}
+
+.result {
+  background: #f0fdf4;
+  border-radius: 12px;
+  padding: 18px;
+  line-height: 1.7;
+}
